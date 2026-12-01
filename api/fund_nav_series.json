@@ -1,9 +1,9 @@
 {
   "schema": "fund-readonly-summary-with-series/v1",
   "readonly": true,
-  "generated_at": "2026-11-30 10:22:29",
-  "snapshot_date": "2026-11-30",
-  "as_of_nav_date": "2026-11-27",
+  "generated_at": "2026-12-01 13:28:55",
+  "snapshot_date": "2026-12-01",
+  "as_of_nav_date": "2026-11-30",
   "has_new_nav_on_snapshot_date": false,
   "fund_count": 21,
   "nav_scope": "near_1y",
@@ -62,8 +62,8 @@
     {
       "fund_code": "000218",
       "fund_name": "国泰黄金ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.8230",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.8278",
       "nav_type": "official",
       "historical_high": "4.4715",
       "historical_high_date": "2026-01-29",
@@ -72,8 +72,8 @@
       "previous_high_nav": "4.4715",
       "previous_high_nav_date": "2026-01-29",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "3.6231",
       "six_month_high_date": "2026-08-24",
       "six_month_low": "2.7297",
@@ -82,10 +82,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2016-04-13",
-      "history_end_date": "2026-11-27",
-      "history_count": 2589,
-      "historical_position": "0.5279",
-      "six_month_position": "0.1044",
+      "history_end_date": "2026-11-30",
+      "history_count": 2590,
+      "historical_position": "0.5292",
+      "six_month_position": "0.1098",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "商品/指数",
@@ -94,13 +94,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "004433",
       "fund_name": "南方有色金属ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2638",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.2786",
       "nav_type": "official",
       "historical_high": "2.4256",
       "historical_high_date": "2026-01-29",
@@ -109,8 +109,8 @@
       "previous_high_nav": "2.4256",
       "previous_high_nav_date": "2026-01-29",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "2.0425",
       "six_month_high_date": "2026-06-22",
       "six_month_low": "1.1755",
@@ -119,10 +119,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2017-09-08",
-      "history_end_date": "2026-11-27",
-      "history_count": 2231,
-      "historical_position": "0.3774",
-      "six_month_position": "0.1018",
+      "history_end_date": "2026-11-30",
+      "history_count": 2232,
+      "historical_position": "0.3853",
+      "six_month_position": "0.1189",
       "sip_mode": "涨跌幅模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -131,13 +131,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "005984",
       "fund_name": "兴业聚华混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.6528",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.6765",
       "nav_type": "official",
       "historical_high": "1.7922",
       "historical_high_date": "2026-05-13",
@@ -146,8 +146,8 @@
       "previous_high_nav": "1.7922",
       "previous_high_nav_date": "2026-05-13",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.7773",
       "six_month_high_date": "2026-07-10",
       "six_month_low": "1.5955",
@@ -156,10 +156,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2020-03-20",
-      "history_end_date": "2026-11-27",
-      "history_count": 1598,
-      "historical_position": "0.8240",
-      "six_month_position": "0.3152",
+      "history_end_date": "2026-11-30",
+      "history_count": 1599,
+      "historical_position": "0.8540",
+      "six_month_position": "0.4455",
       "sip_mode": "均线模式",
       "sip_cycle": "每周四",
       "fund_type": "混合(固收+)",
@@ -168,13 +168,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "006224",
       "fund_name": "中银中债3-5年期农发行债券指数A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1180",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1190",
       "nav_type": "official",
       "historical_high": "1.1382",
       "historical_high_date": "2026-08-17",
@@ -183,8 +183,8 @@
       "previous_high_nav": "1.1382",
       "previous_high_nav_date": "2026-08-17",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.1382",
       "six_month_high_date": "2026-08-17",
       "six_month_low": "1.1117",
@@ -193,10 +193,10 @@
       "recent_low_date": "2026-11-16",
       "recent_low_window_days": 20,
       "history_start_date": "2018-09-19",
-      "history_end_date": "2026-11-27",
-      "history_count": 1979,
-      "historical_position": "0.8538",
-      "six_month_position": "0.2377",
+      "history_end_date": "2026-11-30",
+      "history_count": 1980,
+      "historical_position": "0.8611",
+      "six_month_position": "0.2755",
       "sip_mode": "普通定投",
       "sip_cycle": "每周四",
       "fund_type": "债券",
@@ -205,13 +205,13 @@
       "rating": "A",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "006259",
       "fund_name": "汇添富红利增长混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.8442",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.8407",
       "nav_type": "official",
       "historical_high": "2.2144",
       "historical_high_date": "2021-02-10",
@@ -220,20 +220,20 @@
       "previous_high_nav": "2.2144",
       "previous_high_nav_date": "2021-02-10",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.9427",
       "six_month_high_date": "2026-08-31",
       "six_month_low": "1.7632",
       "six_month_low_date": "2026-06-30",
-      "recent_low": "1.8423",
-      "recent_low_date": "2026-11-25",
+      "recent_low": "1.8407",
+      "recent_low_date": "2026-11-30",
       "recent_low_window_days": 20,
       "history_start_date": "2019-04-26",
-      "history_end_date": "2026-11-27",
-      "history_count": 1820,
-      "historical_position": "0.6978",
-      "six_month_position": "0.4513",
+      "history_end_date": "2026-11-30",
+      "history_count": 1821,
+      "historical_position": "0.6950",
+      "six_month_position": "0.4318",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "混合(主动)",
@@ -242,13 +242,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "007301",
       "fund_name": "国联安中证全指半导体产品与设备ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "3.1056",
+      "nav_date": "2026-11-30",
+      "latest_nav": "3.3174",
       "nav_type": "official",
       "historical_high": "5.5579",
       "historical_high_date": "2026-06-30",
@@ -257,8 +257,8 @@
       "previous_high_nav": "5.5579",
       "previous_high_nav_date": "2026-06-30",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "5.5579",
       "six_month_high_date": "2026-06-30",
       "six_month_low": "2.7141",
@@ -267,10 +267,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2019-06-26",
-      "history_end_date": "2026-11-27",
-      "history_count": 1806,
-      "historical_position": "0.4631",
-      "six_month_position": "0.1377",
+      "history_end_date": "2026-11-30",
+      "history_count": 1807,
+      "historical_position": "0.5095",
+      "six_month_position": "0.2121",
       "sip_mode": "涨跌幅模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -279,13 +279,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "007345",
       "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.0226",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.0937",
       "nav_type": "official",
       "historical_high": "2.8078",
       "historical_high_date": "2026-06-25",
@@ -294,8 +294,8 @@
       "previous_high_nav": "2.8078",
       "previous_high_nav_date": "2026-06-25",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "2.8078",
       "six_month_high_date": "2026-06-25",
       "six_month_low": "1.9204",
@@ -304,10 +304,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2019-05-06",
-      "history_end_date": "2026-11-27",
-      "history_count": 1792,
-      "historical_position": "0.5678",
-      "six_month_position": "0.1152",
+      "history_end_date": "2026-11-30",
+      "history_count": 1793,
+      "historical_position": "0.6069",
+      "six_month_position": "0.1953",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "混合(主动)",
@@ -316,13 +316,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "007817",
       "fund_name": "国泰中证全指通信设备ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.5197",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.6568",
       "nav_type": "official",
       "historical_high": "5.1945",
       "historical_high_date": "2026-06-25",
@@ -331,8 +331,8 @@
       "previous_high_nav": "5.1945",
       "previous_high_nav_date": "2026-06-25",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "5.1945",
       "six_month_high_date": "2026-06-25",
       "six_month_low": "2.1414",
@@ -341,10 +341,10 @@
       "recent_low_date": "2026-11-20",
       "recent_low_window_days": 20,
       "history_start_date": "2019-09-03",
-      "history_end_date": "2026-11-27",
-      "history_count": 1755,
-      "historical_position": "0.3999",
-      "six_month_position": "0.1239",
+      "history_end_date": "2026-11-30",
+      "history_count": 1756,
+      "historical_position": "0.4306",
+      "six_month_position": "0.1688",
       "sip_mode": "涨跌幅模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -353,13 +353,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "010056",
       "fund_name": "平安瑞兴1年持有期混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3961",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3991",
       "nav_type": "official",
       "historical_high": "1.4307",
       "historical_high_date": "2026-06-22",
@@ -368,8 +368,8 @@
       "previous_high_nav": "1.4307",
       "previous_high_nav_date": "2026-06-22",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.4307",
       "six_month_high_date": "2026-06-22",
       "six_month_low": "1.3939",
@@ -378,10 +378,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2020-11-04",
-      "history_end_date": "2026-11-27",
-      "history_count": 1287,
-      "historical_position": "0.9209",
-      "six_month_position": "0.0598",
+      "history_end_date": "2026-11-30",
+      "history_count": 1288,
+      "historical_position": "0.9278",
+      "six_month_position": "0.1413",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "债券(持有期)",
@@ -390,13 +390,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "017481",
       "fund_name": "博时中证全指电力公用事业ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1595",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1564",
       "nav_type": "official",
       "historical_high": "1.3851",
       "historical_high_date": "2026-06-01",
@@ -405,8 +405,8 @@
       "previous_high_nav": "1.3851",
       "previous_high_nav_date": "2026-06-01",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.3851",
       "six_month_high_date": "2026-06-01",
       "six_month_low": "1.1298",
@@ -415,10 +415,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2023-01-06",
-      "history_end_date": "2026-11-27",
-      "history_count": 925,
-      "historical_position": "0.4723",
-      "six_month_position": "0.1163",
+      "history_end_date": "2026-11-30",
+      "history_count": 926,
+      "historical_position": "0.4650",
+      "six_month_position": "0.1042",
       "sip_mode": "涨跌幅模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -427,13 +427,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "017854",
       "fund_name": "易方达云计算联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2800",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3422",
       "nav_type": "official",
       "historical_high": "1.8769",
       "historical_high_date": "2026-01-14",
@@ -442,20 +442,20 @@
       "previous_high_nav": "1.8769",
       "previous_high_nav_date": "2026-01-14",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
-      "six_month_high": "1.6927",
-      "six_month_high_date": "2026-05-28",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
+      "six_month_high": "1.6896",
+      "six_month_high_date": "2026-07-10",
       "six_month_low": "1.1605",
       "six_month_low_date": "2026-11-26",
       "recent_low": "1.1605",
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2023-03-15",
-      "history_end_date": "2026-11-27",
-      "history_count": 900,
-      "historical_position": "0.5024",
-      "six_month_position": "0.2245",
+      "history_end_date": "2026-11-30",
+      "history_count": 901,
+      "historical_position": "0.5543",
+      "six_month_position": "0.3434",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "指数",
@@ -464,13 +464,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "017999",
       "fund_name": "中欧融恒平衡混合C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2997",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3066",
       "nav_type": "official",
       "historical_high": "1.6020",
       "historical_high_date": "2026-02-25",
@@ -479,8 +479,8 @@
       "previous_high_nav": "1.6020",
       "previous_high_nav_date": "2026-02-25",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.4888",
       "six_month_high_date": "2026-08-28",
       "six_month_low": "1.2621",
@@ -489,10 +489,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2023-03-21",
-      "history_end_date": "2026-11-27",
-      "history_count": 852,
-      "historical_position": "0.5588",
-      "six_month_position": "0.1659",
+      "history_end_date": "2026-11-30",
+      "history_count": 853,
+      "historical_position": "0.5689",
+      "six_month_position": "0.1963",
       "sip_mode": "均线模式",
       "sip_cycle": "每周四",
       "fund_type": "混合",
@@ -501,13 +501,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "018125",
       "fund_name": "永赢先进制造智选混合C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.9526",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.1569",
       "nav_type": "official",
       "historical_high": "2.8069",
       "historical_high_date": "2026-01-19",
@@ -516,20 +516,20 @@
       "previous_high_nav": "2.8069",
       "previous_high_nav_date": "2026-01-19",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
-      "six_month_high": "2.5119",
-      "six_month_high_date": "2026-05-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
+      "six_month_high": "2.5009",
+      "six_month_high_date": "2026-07-03",
       "six_month_low": "1.5648",
       "six_month_low_date": "2026-10-15",
       "recent_low": "1.6485",
       "recent_low_date": "2026-11-20",
       "recent_low_window_days": 20,
       "history_start_date": "2023-05-04",
-      "history_end_date": "2026-11-27",
-      "history_count": 861,
-      "historical_position": "0.5955",
-      "six_month_position": "0.4095",
+      "history_end_date": "2026-11-30",
+      "history_count": 862,
+      "historical_position": "0.6922",
+      "six_month_position": "0.6325",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "混合(主动)",
@@ -538,13 +538,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "019869",
       "fund_name": "华夏云计算与大数据ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3299",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3948",
       "nav_type": "official",
       "historical_high": "1.9554",
       "historical_high_date": "2026-01-14",
@@ -553,20 +553,20 @@
       "previous_high_nav": "1.9554",
       "previous_high_nav_date": "2026-01-14",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
-      "six_month_high": "1.7619",
-      "six_month_high_date": "2026-05-28",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
+      "six_month_high": "1.7565",
+      "six_month_high_date": "2026-07-10",
       "six_month_low": "1.2061",
       "six_month_low_date": "2026-11-26",
       "recent_low": "1.2061",
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2023-11-14",
-      "history_end_date": "2026-11-27",
-      "history_count": 732,
-      "historical_position": "0.4910",
-      "six_month_position": "0.2227",
+      "history_end_date": "2026-11-30",
+      "history_count": 733,
+      "historical_position": "0.5438",
+      "six_month_position": "0.3428",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "指数",
@@ -575,13 +575,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "020670",
       "fund_name": "易方达上证科创板芯片ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.8524",
+      "nav_date": "2026-11-30",
+      "latest_nav": "3.0443",
       "nav_type": "official",
       "historical_high": "4.8552",
       "historical_high_date": "2026-06-30",
@@ -590,8 +590,8 @@
       "previous_high_nav": "4.8552",
       "previous_high_nav_date": "2026-06-30",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "4.8552",
       "six_month_high_date": "2026-06-30",
       "six_month_low": "2.3934",
@@ -600,10 +600,10 @@
       "recent_low_date": "2026-11-03",
       "recent_low_window_days": 20,
       "history_start_date": "2024-01-31",
-      "history_end_date": "2026-11-27",
-      "history_count": 679,
-      "historical_position": "0.4904",
-      "six_month_position": "0.1864",
+      "history_end_date": "2026-11-30",
+      "history_count": 680,
+      "historical_position": "0.5392",
+      "six_month_position": "0.2644",
       "sip_mode": "均线模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -612,13 +612,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "022274",
       "fund_name": "国泰港股红利ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1011",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1056",
       "nav_type": "official",
       "historical_high": "1.2531",
       "historical_high_date": "2025-11-12",
@@ -627,8 +627,8 @@
       "previous_high_nav": "1.2531",
       "previous_high_nav_date": "2025-11-12",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.2038",
       "six_month_high_date": "2026-08-21",
       "six_month_low": "1.0472",
@@ -637,10 +637,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2024-10-09",
-      "history_end_date": "2026-11-27",
-      "history_count": 518,
-      "historical_position": "0.5511",
-      "six_month_position": "0.3442",
+      "history_end_date": "2026-11-30",
+      "history_count": 519,
+      "historical_position": "0.5644",
+      "six_month_position": "0.3729",
       "sip_mode": "涨跌幅模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -649,13 +649,13 @@
       "rating": "A",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "023638",
       "fund_name": "国泰A股电网设备ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3869",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.4342",
       "nav_type": "official",
       "historical_high": "2.2731",
       "historical_high_date": "2026-06-22",
@@ -664,8 +664,8 @@
       "previous_high_nav": "2.2731",
       "previous_high_nav_date": "2026-06-22",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "2.2731",
       "six_month_high_date": "2026-06-22",
       "six_month_low": "1.3136",
@@ -674,10 +674,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2025-03-24",
-      "history_end_date": "2026-11-27",
-      "history_count": 408,
-      "historical_position": "0.3651",
-      "six_month_position": "0.0764",
+      "history_end_date": "2026-11-30",
+      "history_count": 409,
+      "historical_position": "0.3990",
+      "six_month_position": "0.1257",
       "sip_mode": "均线模式",
       "sip_cycle": "每周四",
       "fund_type": "指数",
@@ -686,13 +686,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "024412",
       "fund_name": "华夏上证科创板人工智能ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.8569",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.9010",
       "nav_type": "official",
       "historical_high": "1.2977",
       "historical_high_date": "2026-06-30",
@@ -701,8 +701,8 @@
       "previous_high_nav": "1.2977",
       "previous_high_nav_date": "2026-06-30",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "1.2977",
       "six_month_high_date": "2026-06-30",
       "six_month_low": "0.7557",
@@ -711,10 +711,10 @@
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2025-09-23",
-      "history_end_date": "2026-11-27",
-      "history_count": 257,
-      "historical_position": "0.1867",
-      "six_month_position": "0.1867",
+      "history_end_date": "2026-11-30",
+      "history_count": 258,
+      "historical_position": "0.2681",
+      "six_month_position": "0.2681",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "指数",
@@ -723,13 +723,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "025491",
       "fund_name": "平安中证卫星产业指数C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.7216",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.7612",
       "nav_type": "official",
       "historical_high": "1.5848",
       "historical_high_date": "2026-01-12",
@@ -738,20 +738,20 @@
       "previous_high_nav": "1.5848",
       "previous_high_nav_date": "2026-01-12",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
-      "six_month_high": "1.1741",
-      "six_month_high_date": "2026-05-28",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
+      "six_month_high": "1.1509",
+      "six_month_high_date": "2026-07-10",
       "six_month_low": "0.6647",
       "six_month_low_date": "2026-11-26",
       "recent_low": "0.6647",
       "recent_low_date": "2026-11-26",
       "recent_low_window_days": 20,
       "history_start_date": "2025-09-23",
-      "history_end_date": "2026-11-27",
-      "history_count": 274,
-      "historical_position": "0.0618",
-      "six_month_position": "0.1117",
+      "history_end_date": "2026-11-30",
+      "history_count": 275,
+      "historical_position": "0.1049",
+      "six_month_position": "0.1985",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "指数",
@@ -760,13 +760,13 @@
       "rating": "C",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "100032",
       "fund_name": "富国中证红利指数增强A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.9520",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.9510",
       "nav_type": "official",
       "historical_high": "2.4240",
       "historical_high_date": "2015-06-12",
@@ -775,8 +775,8 @@
       "previous_high_nav": "2.4240",
       "previous_high_nav_date": "2015-06-12",
       "is_new_high": "false",
-      "six_month_start": "2026-05-27",
-      "six_month_end": "2026-11-27",
+      "six_month_start": "2026-05-30",
+      "six_month_end": "2026-11-30",
       "six_month_high": "0.9950",
       "six_month_high_date": "2026-08-31",
       "six_month_low": "0.8940",
@@ -785,10 +785,10 @@
       "recent_low_date": "2026-11-25",
       "recent_low_window_days": 20,
       "history_start_date": "2008-12-26",
-      "history_end_date": "2026-11-27",
-      "history_count": 4352,
-      "historical_position": "0.0442",
-      "six_month_position": "0.5743",
+      "history_end_date": "2026-11-30",
+      "history_count": 4353,
+      "historical_position": "0.0435",
+      "six_month_position": "0.5644",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "指数增强",
@@ -797,13 +797,13 @@
       "rating": "B",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     },
     {
       "fund_code": "270042",
       "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2026-11-26",
-      "latest_nav": "7.1072",
+      "nav_date": "2026-11-27",
+      "latest_nav": "7.2900",
       "nav_type": "official",
       "historical_high": "8.5927",
       "historical_high_date": "2026-06-02",
@@ -812,8 +812,8 @@
       "previous_high_nav": "8.5927",
       "previous_high_nav_date": "2026-06-02",
       "is_new_high": "false",
-      "six_month_start": "2026-05-26",
-      "six_month_end": "2026-11-26",
+      "six_month_start": "2026-05-27",
+      "six_month_end": "2026-11-27",
       "six_month_high": "8.5927",
       "six_month_high_date": "2026-06-02",
       "six_month_low": "6.8377",
@@ -822,10 +822,10 @@
       "recent_low_date": "2026-11-20",
       "recent_low_window_days": 20,
       "history_start_date": "2012-08-15",
-      "history_end_date": "2026-11-26",
-      "history_count": 3440,
-      "historical_position": "0.8066",
-      "six_month_position": "0.1536",
+      "history_end_date": "2026-11-27",
+      "history_count": 3441,
+      "historical_position": "0.8304",
+      "six_month_position": "0.2577",
       "sip_mode": "",
       "sip_cycle": "",
       "fund_type": "QDII指数",
@@ -834,7 +834,7 @@
       "rating": "A",
       "rating_status": "初评待用户确认",
       "data_status": "正常",
-      "update_time": "2026-11-30 10:19:58"
+      "update_time": "2026-12-01 13:26:22"
     }
   ],
   "check_log": [
@@ -870,22 +870,10 @@
     }
   ],
   "series_scope": "近 1 年（生成参数 series_days，默认 365 天）内的每日正式单位净值",
-  "series_window_start": "2025-11-27",
-  "series_window_end": "2026-11-27",
-  "series_count": 5102,
+  "series_window_start": "2025-11-30",
+  "series_window_end": "2026-11-30",
+  "series_count": 5081,
   "nav_series": [
-    {
-      "fund_code": "000218",
-      "fund_name": "国泰黄金ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "3.4107"
-    },
-    {
-      "fund_code": "000218",
-      "fund_name": "国泰黄金ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "3.4261"
-    },
     {
       "fund_code": "000218",
       "fund_name": "国泰黄金ETF联接A",
@@ -2333,16 +2321,10 @@
       "unit_nav": "2.8230"
     },
     {
-      "fund_code": "004433",
-      "fund_name": "南方有色金属ETF联接C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.6256"
-    },
-    {
-      "fund_code": "004433",
-      "fund_name": "南方有色金属ETF联接C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.6512"
+      "fund_code": "000218",
+      "fund_name": "国泰黄金ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "2.8278"
     },
     {
       "fund_code": "004433",
@@ -3791,16 +3773,10 @@
       "unit_nav": "1.2638"
     },
     {
-      "fund_code": "005984",
-      "fund_name": "兴业聚华混合A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.6053"
-    },
-    {
-      "fund_code": "005984",
-      "fund_name": "兴业聚华混合A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.6111"
+      "fund_code": "004433",
+      "fund_name": "南方有色金属ETF联接C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.2786"
     },
     {
       "fund_code": "005984",
@@ -5249,16 +5225,10 @@
       "unit_nav": "1.6528"
     },
     {
-      "fund_code": "006224",
-      "fund_name": "中银中债3-5年期农发行债券指数A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.1153"
-    },
-    {
-      "fund_code": "006224",
-      "fund_name": "中银中债3-5年期农发行债券指数A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.1158"
+      "fund_code": "005984",
+      "fund_name": "兴业聚华混合A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.6765"
     },
     {
       "fund_code": "006224",
@@ -6707,16 +6677,10 @@
       "unit_nav": "1.1180"
     },
     {
-      "fund_code": "006259",
-      "fund_name": "汇添富红利增长混合A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.8000"
-    },
-    {
-      "fund_code": "006259",
-      "fund_name": "汇添富红利增长混合A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.8000"
+      "fund_code": "006224",
+      "fund_name": "中银中债3-5年期农发行债券指数A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.1190"
     },
     {
       "fund_code": "006259",
@@ -8165,16 +8129,10 @@
       "unit_nav": "1.8442"
     },
     {
-      "fund_code": "007301",
-      "fund_name": "国联安中证全指半导体产品与设备ETF联接C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "2.6584"
-    },
-    {
-      "fund_code": "007301",
-      "fund_name": "国联安中证全指半导体产品与设备ETF联接C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "2.6904"
+      "fund_code": "006259",
+      "fund_name": "汇添富红利增长混合A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.8407"
     },
     {
       "fund_code": "007301",
@@ -9623,16 +9581,10 @@
       "unit_nav": "3.1056"
     },
     {
-      "fund_code": "007345",
-      "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.8058"
-    },
-    {
-      "fund_code": "007345",
-      "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.8065"
+      "fund_code": "007301",
+      "fund_name": "国联安中证全指半导体产品与设备ETF联接C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "3.3174"
     },
     {
       "fund_code": "007345",
@@ -11081,16 +11033,10 @@
       "unit_nav": "2.0226"
     },
     {
-      "fund_code": "007817",
-      "fund_name": "国泰中证全指通信设备ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "2.5410"
-    },
-    {
-      "fund_code": "007817",
-      "fund_name": "国泰中证全指通信设备ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "2.5485"
+      "fund_code": "007345",
+      "fund_name": "富国科技创新灵活配置混合",
+      "nav_date": "2026-11-30",
+      "unit_nav": "2.0937"
     },
     {
       "fund_code": "007817",
@@ -12539,16 +12485,10 @@
       "unit_nav": "2.5197"
     },
     {
-      "fund_code": "010056",
-      "fund_name": "平安瑞兴1年持有期混合A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.3739"
-    },
-    {
-      "fund_code": "010056",
-      "fund_name": "平安瑞兴1年持有期混合A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.3744"
+      "fund_code": "007817",
+      "fund_name": "国泰中证全指通信设备ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "2.6568"
     },
     {
       "fund_code": "010056",
@@ -13997,16 +13937,10 @@
       "unit_nav": "1.3961"
     },
     {
-      "fund_code": "017481",
-      "fund_name": "博时中证全指电力公用事业ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.1418"
-    },
-    {
-      "fund_code": "017481",
-      "fund_name": "博时中证全指电力公用事业ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.1434"
+      "fund_code": "010056",
+      "fund_name": "平安瑞兴1年持有期混合A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.3991"
     },
     {
       "fund_code": "017481",
@@ -15455,16 +15389,10 @@
       "unit_nav": "1.1595"
     },
     {
-      "fund_code": "017854",
-      "fund_name": "易方达云计算联接C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.4957"
-    },
-    {
-      "fund_code": "017854",
-      "fund_name": "易方达云计算联接C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.4976"
+      "fund_code": "017481",
+      "fund_name": "博时中证全指电力公用事业ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.1564"
     },
     {
       "fund_code": "017854",
@@ -16913,16 +16841,10 @@
       "unit_nav": "1.2800"
     },
     {
-      "fund_code": "017999",
-      "fund_name": "中欧融恒平衡混合C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.5174"
-    },
-    {
-      "fund_code": "017999",
-      "fund_name": "中欧融恒平衡混合C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.5173"
+      "fund_code": "017854",
+      "fund_name": "易方达云计算联接C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.3422"
     },
     {
       "fund_code": "017999",
@@ -18371,16 +18293,10 @@
       "unit_nav": "1.2997"
     },
     {
-      "fund_code": "018125",
-      "fund_name": "永赢先进制造智选混合C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "2.1035"
-    },
-    {
-      "fund_code": "018125",
-      "fund_name": "永赢先进制造智选混合C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "2.1297"
+      "fund_code": "017999",
+      "fund_name": "中欧融恒平衡混合C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.3066"
     },
     {
       "fund_code": "018125",
@@ -19829,16 +19745,10 @@
       "unit_nav": "1.9526"
     },
     {
-      "fund_code": "019869",
-      "fund_name": "华夏云计算与大数据ETF联接C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.5568"
-    },
-    {
-      "fund_code": "019869",
-      "fund_name": "华夏云计算与大数据ETF联接C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.5588"
+      "fund_code": "018125",
+      "fund_name": "永赢先进制造智选混合C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "2.1569"
     },
     {
       "fund_code": "019869",
@@ -21287,16 +21197,10 @@
       "unit_nav": "1.3299"
     },
     {
-      "fund_code": "020670",
-      "fund_name": "易方达上证科创板芯片ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "2.2562"
-    },
-    {
-      "fund_code": "020670",
-      "fund_name": "易方达上证科创板芯片ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "2.2874"
+      "fund_code": "019869",
+      "fund_name": "华夏云计算与大数据ETF联接C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.3948"
     },
     {
       "fund_code": "020670",
@@ -22745,16 +22649,10 @@
       "unit_nav": "2.8524"
     },
     {
-      "fund_code": "022274",
-      "fund_name": "国泰港股红利ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.1916"
-    },
-    {
-      "fund_code": "022274",
-      "fund_name": "国泰港股红利ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.1844"
+      "fund_code": "020670",
+      "fund_name": "易方达上证科创板芯片ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "3.0443"
     },
     {
       "fund_code": "022274",
@@ -24203,16 +24101,10 @@
       "unit_nav": "1.1011"
     },
     {
-      "fund_code": "023638",
-      "fund_name": "国泰A股电网设备ETF联接A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.4708"
-    },
-    {
-      "fund_code": "023638",
-      "fund_name": "国泰A股电网设备ETF联接A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.4912"
+      "fund_code": "022274",
+      "fund_name": "国泰港股红利ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.1056"
     },
     {
       "fund_code": "023638",
@@ -25661,16 +25553,10 @@
       "unit_nav": "1.3869"
     },
     {
-      "fund_code": "024412",
-      "fund_name": "华夏上证科创板人工智能ETF联接C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "0.9579"
-    },
-    {
-      "fund_code": "024412",
-      "fund_name": "华夏上证科创板人工智能ETF联接C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "0.9640"
+      "fund_code": "023638",
+      "fund_name": "国泰A股电网设备ETF联接A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "1.4342"
     },
     {
       "fund_code": "024412",
@@ -27119,16 +27005,10 @@
       "unit_nav": "0.8569"
     },
     {
-      "fund_code": "025491",
-      "fund_name": "平安中证卫星产业指数C",
-      "nav_date": "2025-11-27",
-      "unit_nav": "0.9597"
-    },
-    {
-      "fund_code": "025491",
-      "fund_name": "平安中证卫星产业指数C",
-      "nav_date": "2025-11-28",
-      "unit_nav": "0.9793"
+      "fund_code": "024412",
+      "fund_name": "华夏上证科创板人工智能ETF联接C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "0.9010"
     },
     {
       "fund_code": "025491",
@@ -28577,16 +28457,10 @@
       "unit_nav": "0.7216"
     },
     {
-      "fund_code": "100032",
-      "fund_name": "富国中证红利指数增强A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "1.0260"
-    },
-    {
-      "fund_code": "100032",
-      "fund_name": "富国中证红利指数增强A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "1.0270"
+      "fund_code": "025491",
+      "fund_name": "平安中证卫星产业指数C",
+      "nav_date": "2026-11-30",
+      "unit_nav": "0.7612"
     },
     {
       "fund_code": "100032",
@@ -30035,16 +29909,10 @@
       "unit_nav": "0.9520"
     },
     {
-      "fund_code": "270042",
-      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2025-11-27",
-      "unit_nav": "7.3591"
-    },
-    {
-      "fund_code": "270042",
-      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2025-11-28",
-      "unit_nav": "7.4176"
+      "fund_code": "100032",
+      "fund_name": "富国中证红利指数增强A",
+      "nav_date": "2026-11-30",
+      "unit_nav": "0.9510"
     },
     {
       "fund_code": "270042",
@@ -31485,6 +31353,12 @@
       "fund_name": "广发纳斯达克100ETF联接(QDII)A",
       "nav_date": "2026-11-26",
       "unit_nav": "7.1072"
+    },
+    {
+      "fund_code": "270042",
+      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
+      "nav_date": "2026-11-27",
+      "unit_nav": "7.2900"
     }
   ]
 }
