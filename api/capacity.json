@@ -1,6 +1,6 @@
 {
   "schema": "api_capacity/v1",
-  "generated_at": "2026-11-30 10:22:29",
+  "generated_at": "2026-12-01 13:28:55",
   "policy": {
     "hard_chars": 100000,
     "hard_bytes": 97280,
@@ -19,27 +19,27 @@
   },
   "worst_endpoint": {
     "rel": "api/valuation.json",
-    "bytes": 96150,
-    "chars": 73110,
-    "bytes_pct": 98.8,
-    "chars_pct": 73.1,
+    "bytes": 95839,
+    "chars": 72959,
+    "bytes_pct": 98.5,
+    "chars_pct": 73.0,
     "status": "watch"
   },
   "endpoints": [
     {
       "rel": "api/fund_nav_series.json",
-      "bytes": 838657,
-      "chars": 730823,
-      "bytes_pct": 862.1,
-      "chars_pct": 730.8,
+      "bytes": 835344,
+      "chars": 727938,
+      "bytes_pct": 858.7,
+      "chars_pct": 727.9,
       "status": "exempt"
     },
     {
       "rel": "api/valuation.json",
-      "bytes": 96150,
-      "chars": 73110,
-      "bytes_pct": 98.8,
-      "chars_pct": 73.1,
+      "bytes": 95839,
+      "chars": 72959,
+      "bytes_pct": 98.5,
+      "chars_pct": 73.0,
       "status": "watch"
     },
     {
@@ -52,35 +52,35 @@
     },
     {
       "rel": "api/signals.json",
-      "bytes": 80815,
-      "chars": 68864,
-      "bytes_pct": 83.1,
-      "chars_pct": 68.9,
+      "bytes": 78374,
+      "chars": 67130,
+      "bytes_pct": 80.6,
+      "chars_pct": 67.1,
       "status": "watch"
     },
     {
       "rel": "api/performance.json",
-      "bytes": 77946,
-      "chars": 77040,
+      "bytes": 77969,
+      "chars": 77063,
       "bytes_pct": 80.1,
-      "chars_pct": 77.0,
+      "chars_pct": 77.1,
       "status": "watch"
     },
     {
       "rel": "api/signals_brief.json",
-      "bytes": 56002,
-      "chars": 45380,
-      "bytes_pct": 57.6,
-      "chars_pct": 45.4,
+      "bytes": 54859,
+      "chars": 44632,
+      "bytes_pct": 56.4,
+      "chars_pct": 44.6,
       "status": "ok"
     },
     {
       "rel": "api/nav/{fund_code}.json",
       "files": 21,
-      "bytes": 43889,
-      "chars": 35593,
-      "bytes_pct": 45.1,
-      "chars_pct": 35.6,
+      "bytes": 43710,
+      "chars": 35448,
+      "bytes_pct": 44.9,
+      "chars_pct": 35.4,
       "status": "ok"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "rel": "api/history/{fund_code}/page/{page}.json",
-      "files": 237,
+      "files": 238,
       "bytes": 16897,
       "chars": 16809,
       "bytes_pct": 17.4,
