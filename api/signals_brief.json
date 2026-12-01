@@ -1,85 +1,75 @@
 {
   "schema": "fund_daily_signals/v4",
   "readonly": true,
-  "generated_at": "2026-11-30 10:22:29",
-  "as_of_nav_date": "2026-11-27",
+  "generated_at": "2026-12-01 13:28:55",
+  "as_of_nav_date": "2026-11-30",
   "rules_version": "V6.3",
   "daily_command": "按基金管理系统复盘",
   "signal_counts": {
     "take_profit_candidate": 4,
-    "add_position_candidate": 2,
-    "hold": 15,
+    "add_position_candidate": 1,
+    "hold": 16,
     "unknown": 0,
     "take_profit_already_satisfied": 1,
     "take_profit_caliber_conflict": 1,
     "take_profit_pending_confirmation": 0,
     "take_profit_verification_required": 1,
     "blocked_by_six_month_check": 0,
-    "blocked_by_valuation_gate": 8
+    "blocked_by_valuation_gate": 6
   },
   "caliber_conflicts_count": 4,
   "caliber_conflicts": [
     {
       "fund_code": "004433",
       "fund_name": "南方有色金属ETF联接C",
-      "unit_nav_position_pct": 37.74,
-      "accumulated_nav_position_pct": 42.91,
+      "unit_nav_position_pct": 38.53,
+      "accumulated_nav_position_pct": 43.7,
       "divergence_pp": -5.17,
       "note": "口径分歧显著，操作前必须以累计净值口径人工复核"
     },
     {
       "fund_code": "006224",
       "fund_name": "中银中债3-5年期农发行债券指数A",
-      "unit_nav_position_pct": 85.38,
-      "accumulated_nav_position_pct": 98.67,
-      "divergence_pp": -13.29,
+      "unit_nav_position_pct": 86.11,
+      "accumulated_nav_position_pct": 98.99,
+      "divergence_pp": -12.88,
       "note": "口径分歧显著，操作前必须以累计净值口径人工复核"
     },
     {
       "fund_code": "022274",
       "fund_name": "国泰港股红利ETF联接A",
-      "unit_nav_position_pct": 55.11,
-      "accumulated_nav_position_pct": 65.3,
-      "divergence_pp": -10.19,
+      "unit_nav_position_pct": 56.44,
+      "accumulated_nav_position_pct": 66.58,
+      "divergence_pp": -10.14,
       "note": "口径分歧显著，操作前必须以累计净值口径人工复核"
     },
     {
       "fund_code": "100032",
       "fund_name": "富国中证红利指数增强A",
-      "unit_nav_position_pct": 4.42,
-      "accumulated_nav_position_pct": 96.13,
-      "divergence_pp": -91.71,
+      "unit_nav_position_pct": 4.35,
+      "accumulated_nav_position_pct": 96.09,
+      "divergence_pp": -91.74,
       "note": "口径分歧显著，操作前必须以累计净值口径人工复核"
     }
   ],
   "add_blocked_by_six_month": [],
   "monthly_budget": {
-    "month": "2026-11",
+    "month": "2026-12",
     "total_budget": 2000.0,
-    "candidate_count": 1,
+    "candidate_count": 0,
     "blocked_by_budget_count": 0,
     "budget_sufficient": true,
     "note": "公开通道只保留月度预算总额（V5.8 规则常量 2000 元/月，非个人数据）与结论性字段（候选只数/是否超预算）；已用金额、剩余额度、当日分配额属个人交易记录，见本地台账 07_持仓账本、本地清单 08_每日操作清单 与私有通道（2026-10-12 C2 公开通道边界）"
   },
-  "add_allocation": [
-    {
-      "rank": 1,
-      "fund_code": "007817",
-      "fund_name": "国泰中证全指通信设备ETF联接A",
-      "rating": "B",
-      "quality_score": 6.0,
-      "historical_position_pct": 39.99,
-      "amount_note": "补仓金额按 V5.8 六档金额表 × 评级修正 × 反弹修正 × 连跌修正计算；具体金额属账户资金安排，仅本地清单与私有通道输出（2026-10-12 C2 公开通道边界）"
-    }
-  ],
+  "add_allocation": [],
   "forbidden_add_list": [
     {
       "fund_code": "025491",
       "fund_name": "平安中证卫星产业指数C",
       "rating": "C",
       "quality_score": 4.0,
-      "historical_position_pct": 6.18,
-      "reason": "评级 C 级（4.0 分）：暂停主动补仓（谨慎持有）；虽然分位 6.18% 处于5%~10% 极端区域，但按 V5.8 不得主动补仓"
+      "historical_position_pct": 10.49,
+      "reason": "评级 C 级（4.0 分）：暂停主动补仓（谨慎持有）；虽然分位 10.49% 处于10%~20% 深度低估，但按 V5.8 不得主动补仓"
     }
   ],
   "priority_actions": [
@@ -89,7 +79,7 @@
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 92%~95% 档：累计目标 75%",
-      "historical_position_pct": 92.09,
+      "historical_position_pct": 92.78,
       "confidence": "high",
       "rating": "B",
       "quality_score": 6.0
@@ -100,7 +90,7 @@
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 85%~90% 档：累计目标 35%",
-      "historical_position_pct": 85.38,
+      "historical_position_pct": 86.11,
       "confidence": "low",
       "rating": "A",
       "quality_score": 8.0
@@ -110,8 +100,8 @@
       "fund_name": "兴业聚华混合A",
       "signal": "take_profit",
       "signal_label": "止盈候选",
-      "signal_tier": "累计止盈 80%~85% 档：累计目标 20%",
-      "historical_position_pct": 82.4,
+      "signal_tier": "累计止盈 85%~90% 档：累计目标 35%",
+      "historical_position_pct": 85.4,
       "confidence": "high",
       "rating": "B",
       "quality_score": 6.0
@@ -122,7 +112,7 @@
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 80%~85% 档：累计目标 20%",
-      "historical_position_pct": 80.66,
+      "historical_position_pct": 83.04,
       "confidence": "high",
       "rating": "A",
       "quality_score": 9.0
@@ -132,22 +122,11 @@
       "fund_name": "平安中证卫星产业指数C",
       "signal": "add_position",
       "signal_label": "补仓候选",
-      "signal_tier": "5%~10%（大额补仓候选区，必须先做基金质量与风险复检）",
-      "historical_position_pct": 6.18,
+      "signal_tier": "10%~20%（更严格评估风险，不因下跌自动加码）",
+      "historical_position_pct": 10.49,
       "confidence": "high",
       "rating": "C",
       "quality_score": 4.0
-    },
-    {
-      "fund_code": "007817",
-      "fund_name": "国泰中证全指通信设备ETF联接A",
-      "signal": "add_position",
-      "signal_label": "补仓候选",
-      "signal_tier": "35%~50%（轻度主动布局：方向信号档，不产生金额）",
-      "historical_position_pct": 39.99,
-      "confidence": "high",
-      "rating": "B",
-      "quality_score": 6.0
     }
   ],
   "public_channel_boundary": "2026-10-12 C2 决定：公开通道只输出结论，不输出账户相关金额。已移除 add_base_amount / add_final_amount / add_allocated_amount / computed_amount / allocated_amount 及月度资金池的已用、剩余、当日分配金额；保留历史位置、补仓档位（add_base_tier）、补仓资格、建议原因、是否超预算等结论性字段。这不修改 V5.8 补仓金额规则、2000 元月池或 V6.1 七档止盈目标——金额照旧计算，完整金额见本地清单 08_每日操作清单 与私有持仓通道 getHoldings。公开通道同时不输出任何持仓份额、成本、市值与收益。",
@@ -156,25 +135,25 @@
     {
       "fund_code": "000218",
       "fund_name": "国泰黄金ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.8230",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.8278",
       "data_status": "正常",
-      "historical_position_pct": 52.79,
-      "six_month_position_pct": 10.44,
+      "historical_position_pct": 52.92,
+      "six_month_position_pct": 10.98,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 3.42,
+      "rebound_from_recent_low_pct": 3.59,
       "next_up": {
         "at_pct": 65.0,
-        "distance_pp": 12.21,
+        "distance_pp": 12.08,
         "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
         "at_pct": 50.0,
-        "distance_pp": 2.79,
+        "distance_pp": 2.92,
         "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
@@ -216,25 +195,25 @@
     {
       "fund_code": "004433",
       "fund_name": "南方有色金属ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2638",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.2786",
       "data_status": "正常",
-      "historical_position_pct": 37.74,
-      "six_month_position_pct": 10.18,
+      "historical_position_pct": 38.53,
+      "six_month_position_pct": 11.89,
       "signal": "hold",
       "signal_label": "不补仓（估值偏贵或未确认）",
       "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.29，状态「观察」",
       "confidence": "low",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 7.51,
+      "rebound_from_recent_low_pct": 8.77,
       "next_up": {
         "at_pct": 50.0,
-        "distance_pp": 12.26,
+        "distance_pp": 11.47,
         "effect": "退出主动补仓区（≥50% 不补仓）"
       },
       "next_down": {
         "at_pct": 35.0,
-        "distance_pp": 2.74,
+        "distance_pp": 3.53,
         "effect": "进入更深补仓档（20%~35%）"
       },
       "take_profit": {
@@ -253,7 +232,7 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
@@ -274,34 +253,34 @@
     {
       "fund_code": "005984",
       "fund_name": "兴业聚华混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.6528",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.6765",
       "data_status": "正常",
-      "historical_position_pct": 82.4,
-      "six_month_position_pct": 31.52,
+      "historical_position_pct": 85.4,
+      "six_month_position_pct": 44.55,
       "signal": "take_profit",
       "signal_label": "止盈候选",
-      "signal_tier": "累计止盈 80%~85% 档：累计目标 20%",
+      "signal_tier": "累计止盈 85%~90% 档：累计目标 35%",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 3.59,
+      "rebound_from_recent_low_pct": 5.08,
       "next_up": {
-        "at_pct": 85.0,
-        "distance_pp": 2.6,
-        "effect": "进入累计止盈第二档"
+        "at_pct": 90.0,
+        "distance_pp": 4.6,
+        "effect": "进入累计止盈第三档"
       },
       "next_down": {
-        "at_pct": 75.0,
-        "distance_pp": 7.4,
-        "effect": "退出累计止盈模式"
+        "at_pct": 85.0,
+        "distance_pp": 0.4,
+        "effect": "回落至累计止盈第一档"
       },
       "take_profit": {
-        "tier": "80%~85%"
+        "tier": "85%~90%"
       },
       "valuation": {
         "valuation_status": "不适用",
         "valuation_score": null,
-        "reason": "历史位置 82.40% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+        "reason": "历史位置 85.40% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "na",
         "benchmark_index_name": "",
         "gates_all_passed": false,
@@ -334,35 +313,35 @@
     {
       "fund_code": "006224",
       "fund_name": "中银中债3-5年期农发行债券指数A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1180",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1190",
       "data_status": "正常",
-      "historical_position_pct": 85.38,
-      "six_month_position_pct": 23.77,
+      "historical_position_pct": 86.11,
+      "six_month_position_pct": 27.55,
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 85%~90% 档：累计目标 35%",
       "confidence": "low",
-      "consecutive_fall_days": 5,
-      "rebound_from_recent_low_pct": 0.04,
+      "consecutive_fall_days": 0,
+      "rebound_from_recent_low_pct": 0.13,
       "next_up": {
         "at_pct": 90.0,
-        "distance_pp": 4.62,
+        "distance_pp": 3.89,
         "effect": "进入累计止盈第三档"
       },
       "next_down": {
         "at_pct": 85.0,
-        "distance_pp": 0.38,
+        "distance_pp": 1.11,
         "effect": "回落至累计止盈第一档"
       },
       "take_profit": {
         "tier": "85%~90%",
-        "caliber_conflict_pp": -13.29
+        "caliber_conflict_pp": -12.88
       },
       "valuation": {
         "valuation_status": "不适用",
         "valuation_score": null,
-        "reason": "历史位置 85.38% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+        "reason": "历史位置 86.11% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "na",
         "benchmark_index_name": "",
         "gates_all_passed": false,
@@ -395,25 +374,25 @@
     {
       "fund_code": "006259",
       "fund_name": "汇添富红利增长混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.8442",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.8407",
       "data_status": "正常",
-      "historical_position_pct": 69.78,
-      "six_month_position_pct": 45.13,
+      "historical_position_pct": 69.5,
+      "six_month_position_pct": 43.18,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
-      "consecutive_fall_days": 1,
-      "rebound_from_recent_low_pct": 0.1,
+      "consecutive_fall_days": 2,
+      "rebound_from_recent_low_pct": 0.0,
       "next_up": {
         "at_pct": 70.0,
-        "distance_pp": 0.22,
+        "distance_pp": 0.5,
         "effect": "触发定投停止线（已确认暂停的不变）"
       },
       "next_down": {
         "at_pct": 65.0,
-        "distance_pp": 4.78,
+        "distance_pp": 4.5,
         "effect": "进入恢复待复核区（恢复定投须复核+用户确认）"
       },
       "take_profit": {
@@ -421,8 +400,8 @@
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 2.7,
-        "reason": "历史位置 69.78% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+        "valuation_score": 2.8,
+        "reason": "历史位置 69.50% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "proxy",
         "benchmark_index_name": "中证红利",
         "gates_all_passed": false,
@@ -432,12 +411,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "主动红利风格基金，非跟踪指数，用中证红利(SH000922)作主题参考",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 2.7,
+        "research_score": 2.8,
         "basis": "full",
         "confidence": "Medium",
         "conclusion": "偏贵",
@@ -454,34 +433,34 @@
     {
       "fund_code": "007301",
       "fund_name": "国联安中证全指半导体产品与设备ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "3.1056",
+      "nav_date": "2026-11-30",
+      "latest_nav": "3.3174",
       "data_status": "正常",
-      "historical_position_pct": 46.31,
-      "six_month_position_pct": 13.77,
+      "historical_position_pct": 50.95,
+      "six_month_position_pct": 21.21,
       "signal": "hold",
-      "signal_label": "不补仓（估值偏贵或未确认）",
-      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.08，状态「观察」",
+      "signal_label": "持有观察",
+      "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 14.42,
+      "rebound_from_recent_low_pct": 22.23,
       "next_up": {
-        "at_pct": 50.0,
-        "distance_pp": 3.69,
-        "effect": "退出主动补仓区（≥50% 不补仓）"
+        "at_pct": 65.0,
+        "distance_pp": 14.05,
+        "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
-        "at_pct": 35.0,
-        "distance_pp": 11.31,
-        "effect": "进入更深补仓档（20%~35%）"
+        "at_pct": 50.0,
+        "distance_pp": 0.95,
+        "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
       },
       "valuation": {
         "valuation_status": "合理",
-        "valuation_score": 5.6,
-        "reason": "长期低位但估值评分 5.6 < 7：估值偏贵或基本面变化，不补仓",
+        "valuation_score": 5.1,
+        "reason": "未进入补仓分层，正常持有",
         "match_level": "proxy",
         "benchmark_index_name": "中证电子",
         "gates_all_passed": false,
@@ -491,12 +470,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "半导体设备属电子大类，用中证电子(CSI930652)近似",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 5.6,
+        "research_score": 5.1,
         "basis": "full",
         "confidence": "Medium",
         "conclusion": "中性偏贵",
@@ -513,25 +492,25 @@
     {
       "fund_code": "007345",
       "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.0226",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.0937",
       "data_status": "正常",
-      "historical_position_pct": 56.78,
-      "six_month_position_pct": 11.52,
+      "historical_position_pct": 60.69,
+      "six_month_position_pct": 19.53,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 5.32,
+      "rebound_from_recent_low_pct": 9.02,
       "next_up": {
         "at_pct": 65.0,
-        "distance_pp": 8.22,
+        "distance_pp": 4.31,
         "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
         "at_pct": 50.0,
-        "distance_pp": 6.78,
+        "distance_pp": 10.69,
         "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
@@ -539,7 +518,7 @@
       },
       "valuation": {
         "valuation_status": "合理",
-        "valuation_score": 7.9,
+        "valuation_score": 7.5,
         "reason": "未进入补仓分层，正常持有",
         "match_level": "proxy",
         "benchmark_index_name": "科技龙头",
@@ -550,12 +529,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "主动科技创新，宽主题参考（科技龙头 CSI931087）",
         "proxy_confidence": "Low"
       },
       "research": {
-        "research_score": 7.9,
+        "research_score": 7.5,
         "basis": "full",
         "confidence": "Low",
         "conclusion": "中性偏便宜",
@@ -572,25 +551,25 @@
     {
       "fund_code": "007817",
       "fund_name": "国泰中证全指通信设备ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.5197",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.6568",
       "data_status": "正常",
-      "historical_position_pct": 39.99,
-      "six_month_position_pct": 12.39,
-      "signal": "add_position",
-      "signal_label": "补仓候选",
-      "signal_tier": "35%~50%（轻度主动布局：方向信号档，不产生金额）",
+      "historical_position_pct": 43.06,
+      "six_month_position_pct": 16.88,
+      "signal": "hold",
+      "signal_label": "不补仓（估值偏贵或未确认）",
+      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.35，状态「观察」",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 17.67,
+      "rebound_from_recent_low_pct": 24.07,
       "next_up": {
         "at_pct": 50.0,
-        "distance_pp": 10.01,
+        "distance_pp": 6.94,
         "effect": "退出主动补仓区（≥50% 不补仓）"
       },
       "next_down": {
         "at_pct": 35.0,
-        "distance_pp": 4.99,
+        "distance_pp": 8.06,
         "effect": "进入更深补仓档（20%~35%）"
       },
       "take_profit": {
@@ -598,23 +577,23 @@
       },
       "valuation": {
         "valuation_status": "合理",
-        "valuation_score": 7.1,
-        "reason": "三关全过（历史 39.99% < 50%、近 6 月 12.39% < 50%、估值 7.1 ≥ 7），综合评分 6.53",
+        "valuation_score": 6.5,
+        "reason": "长期低位但估值评分 6.5 < 7：估值偏贵或基本面变化，不补仓",
         "match_level": "proxy",
         "benchmark_index_name": "5G通讯",
-        "gates_all_passed": true,
+        "gates_all_passed": false,
         "valuation_missing": false,
         "valuation_missing_reason": "",
         "valuation_data_status": "proxy",
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "通信设备与 5G 通讯主题(CSI931079)近似",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 7.1,
+        "research_score": 6.5,
         "basis": "full",
         "confidence": "Medium",
         "conclusion": "中性偏便宜",
@@ -631,25 +610,25 @@
     {
       "fund_code": "010056",
       "fund_name": "平安瑞兴1年持有期混合A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3961",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3991",
       "data_status": "正常",
-      "historical_position_pct": 92.09,
-      "six_month_position_pct": 5.98,
+      "historical_position_pct": 92.78,
+      "six_month_position_pct": 14.13,
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 92%~95% 档：累计目标 75%",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 0.16,
+      "rebound_from_recent_low_pct": 0.37,
       "next_up": {
         "at_pct": 95.0,
-        "distance_pp": 2.91,
+        "distance_pp": 2.22,
         "effect": "进入累计止盈第五档"
       },
       "next_down": {
         "at_pct": 92.0,
-        "distance_pp": 0.09,
+        "distance_pp": 0.78,
         "effect": "回落至累计止盈第三档"
       },
       "take_profit": {
@@ -658,7 +637,7 @@
       "valuation": {
         "valuation_status": "不适用",
         "valuation_score": null,
-        "reason": "历史位置 92.09% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+        "reason": "历史位置 92.78% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "na",
         "benchmark_index_name": "",
         "gates_all_passed": false,
@@ -691,25 +670,25 @@
     {
       "fund_code": "017481",
       "fund_name": "博时中证全指电力公用事业ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1595",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1564",
       "data_status": "正常",
-      "historical_position_pct": 47.23,
-      "six_month_position_pct": 11.63,
+      "historical_position_pct": 46.5,
+      "six_month_position_pct": 10.42,
       "signal": "hold",
       "signal_label": "不补仓（估值偏贵或未确认）",
       "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.29，状态「观察」",
       "confidence": "high",
-      "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 1.13,
+      "consecutive_fall_days": 1,
+      "rebound_from_recent_low_pct": 0.85,
       "next_up": {
         "at_pct": 50.0,
-        "distance_pp": 2.77,
+        "distance_pp": 3.5,
         "effect": "退出主动补仓区（≥50% 不补仓）"
       },
       "next_down": {
         "at_pct": 35.0,
-        "distance_pp": 12.23,
+        "distance_pp": 11.5,
         "effect": "进入更深补仓档（20%~35%）"
       },
       "take_profit": {
@@ -718,7 +697,7 @@
       "valuation": {
         "valuation_status": "待确认（仅 PE 口径，缺 PB）",
         "valuation_score": null,
-        "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 0.7 亦 < 7 分（单维度信号，不构成完整估值结论）",
+        "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 0.8 亦 < 7 分（单维度信号，不构成完整估值结论）",
         "match_level": "exact",
         "benchmark_index_name": "中证全指电力公用事业指数",
         "gates_all_passed": false,
@@ -728,12 +707,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
       "research": {
-        "research_score": 0.7,
+        "research_score": 0.8,
         "basis": "degraded_pe_only",
         "confidence": "Medium",
         "conclusion": "明显偏贵（单维度）",
@@ -749,25 +728,25 @@
     {
       "fund_code": "017854",
       "fund_name": "易方达云计算联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2800",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3422",
       "data_status": "正常",
-      "historical_position_pct": 50.24,
-      "six_month_position_pct": 22.45,
+      "historical_position_pct": 55.43,
+      "six_month_position_pct": 34.34,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 10.3,
+      "rebound_from_recent_low_pct": 15.66,
       "next_up": {
         "at_pct": 65.0,
-        "distance_pp": 14.76,
+        "distance_pp": 9.57,
         "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
         "at_pct": 50.0,
-        "distance_pp": 0.24,
+        "distance_pp": 5.43,
         "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
@@ -786,12 +765,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
       "research": {
-        "research_score": 8.7,
+        "research_score": 8.2,
         "basis": "degraded_pe_only",
         "confidence": "Medium",
         "conclusion": "明显偏便宜（单维度）",
@@ -807,25 +786,25 @@
     {
       "fund_code": "017999",
       "fund_name": "中欧融恒平衡混合C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.2997",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3066",
       "data_status": "正常",
-      "historical_position_pct": 55.88,
-      "six_month_position_pct": 16.59,
+      "historical_position_pct": 56.89,
+      "six_month_position_pct": 19.63,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 2.98,
+      "rebound_from_recent_low_pct": 3.53,
       "next_up": {
         "at_pct": 65.0,
-        "distance_pp": 9.12,
+        "distance_pp": 8.11,
         "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
         "at_pct": 50.0,
-        "distance_pp": 5.88,
+        "distance_pp": 6.89,
         "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
@@ -833,7 +812,7 @@
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 4.8,
+        "valuation_score": 4.6,
         "reason": "未进入补仓分层，正常持有",
         "match_level": "proxy",
         "benchmark_index_name": "沪深300",
@@ -844,12 +823,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "主动平衡混合，用沪深300(SH000300)宽基参考",
         "proxy_confidence": "Low"
       },
       "research": {
-        "research_score": 4.8,
+        "research_score": 4.6,
         "basis": "full",
         "confidence": "Low",
         "conclusion": "中性偏贵",
@@ -866,26 +845,26 @@
     {
       "fund_code": "018125",
       "fund_name": "永赢先进制造智选混合C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.9526",
+      "nav_date": "2026-11-30",
+      "latest_nav": "2.1569",
       "data_status": "正常",
-      "historical_position_pct": 59.55,
-      "six_month_position_pct": 40.95,
+      "historical_position_pct": 69.22,
+      "six_month_position_pct": 63.25,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 18.45,
+      "rebound_from_recent_low_pct": 30.84,
       "next_up": {
-        "at_pct": 65.0,
-        "distance_pp": 5.45,
-        "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
+        "at_pct": 70.0,
+        "distance_pp": 0.78,
+        "effect": "触发定投停止线（已确认暂停的不变）"
       },
       "next_down": {
-        "at_pct": 50.0,
-        "distance_pp": 9.55,
-        "effect": "进入补仓区（35%~50% 方向档）"
+        "at_pct": 65.0,
+        "distance_pp": 4.22,
+        "effect": "进入恢复待复核区（恢复定投须复核+用户确认）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
@@ -893,7 +872,7 @@
       "valuation": {
         "valuation_status": "待确认（近似指数，非跟踪标的）",
         "valuation_score": null,
-        "reason": "未进入补仓分层，正常持有",
+        "reason": "历史位置 69.22% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "proxy",
         "benchmark_index_name": "中证智能制造主题指数",
         "gates_all_passed": false,
@@ -903,47 +882,47 @@
         "valuation_data_quality": "Low",
         "valuation_execution_usable": "no",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "主动混合无跟踪标的；业绩基准含中证智能制造主题指数×60%，仅作主题参考",
         "proxy_confidence": "Low"
       },
       "research": {
-        "research_score": 4.2,
+        "research_score": 3.6,
         "basis": "degraded_pe_only",
         "confidence": "Low",
-        "conclusion": "中性偏贵（单维度）",
+        "conclusion": "偏贵（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "dimensions_used": [
           "pe"
         ],
         "usable_for_add_position": false,
         "signal_type": "single_dimension",
-        "conclusion_qualified": "中性偏贵 —— 仅为单维度信号（缺 PB 历史分位），未含净资产端交叉验证，不构成完整估值结论"
+        "conclusion_qualified": "偏贵 —— 仅为单维度信号（缺 PB 历史分位），未含净资产端交叉验证，不构成完整估值结论"
       }
     },
     {
       "fund_code": "019869",
       "fund_name": "华夏云计算与大数据ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3299",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.3948",
       "data_status": "正常",
-      "historical_position_pct": 49.1,
-      "six_month_position_pct": 22.27,
+      "historical_position_pct": 54.38,
+      "six_month_position_pct": 34.28,
       "signal": "hold",
-      "signal_label": "不补仓（估值偏贵或未确认）",
-      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.29，状态「观察」",
+      "signal_label": "持有观察",
+      "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 10.26,
+      "rebound_from_recent_low_pct": 15.65,
       "next_up": {
-        "at_pct": 50.0,
-        "distance_pp": 0.9,
-        "effect": "退出主动补仓区（≥50% 不补仓）"
+        "at_pct": 65.0,
+        "distance_pp": 10.62,
+        "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
-        "at_pct": 35.0,
-        "distance_pp": 14.1,
-        "effect": "进入更深补仓档（20%~35%）"
+        "at_pct": 50.0,
+        "distance_pp": 4.38,
+        "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
@@ -951,7 +930,7 @@
       "valuation": {
         "valuation_status": "待确认（仅 PE 口径，缺 PB）",
         "valuation_score": null,
-        "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 8.7 反而 ≥ 7 分（单维度信号，不构成完整估值结论），但执行口径缺维度、第三关仍不通过，补齐后才能定案",
+        "reason": "未进入补仓分层，正常持有",
         "match_level": "exact",
         "benchmark_index_name": "中证云计算与大数据主题指数",
         "gates_all_passed": false,
@@ -961,12 +940,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
       "research": {
-        "research_score": 8.7,
+        "research_score": 8.2,
         "basis": "degraded_pe_only",
         "confidence": "Medium",
         "conclusion": "明显偏便宜（单维度）",
@@ -982,34 +961,34 @@
     {
       "fund_code": "020670",
       "fund_name": "易方达上证科创板芯片ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "2.8524",
+      "nav_date": "2026-11-30",
+      "latest_nav": "3.0443",
       "data_status": "正常",
-      "historical_position_pct": 49.04,
-      "six_month_position_pct": 18.64,
+      "historical_position_pct": 53.92,
+      "six_month_position_pct": 26.44,
       "signal": "hold",
-      "signal_label": "不补仓（估值偏贵或未确认）",
-      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 5.12，状态「暂停补仓」",
+      "signal_label": "持有观察",
+      "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 19.18,
+      "rebound_from_recent_low_pct": 27.2,
       "next_up": {
-        "at_pct": 50.0,
-        "distance_pp": 0.96,
-        "effect": "退出主动补仓区（≥50% 不补仓）"
+        "at_pct": 65.0,
+        "distance_pp": 11.08,
+        "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
-        "at_pct": 35.0,
-        "distance_pp": 14.04,
-        "effect": "进入更深补仓档（20%~35%）"
+        "at_pct": 50.0,
+        "distance_pp": 3.92,
+        "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 2.4,
-        "reason": "长期低位但估值评分 2.4 < 7：估值偏贵或基本面变化，不补仓",
+        "valuation_score": 2.1,
+        "reason": "未进入补仓分层，正常持有",
         "match_level": "proxy",
         "benchmark_index_name": "科创50",
         "gates_all_passed": false,
@@ -1019,12 +998,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "科创板芯片属科创板，用科创50(SH000688)近似",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 2.4,
+        "research_score": 2.1,
         "basis": "full",
         "confidence": "Medium",
         "conclusion": "偏贵",
@@ -1041,25 +1020,25 @@
     {
       "fund_code": "022274",
       "fund_name": "国泰港股红利ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.1011",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.1056",
       "data_status": "正常",
-      "historical_position_pct": 55.11,
-      "six_month_position_pct": 34.42,
+      "historical_position_pct": 56.44,
+      "six_month_position_pct": 37.29,
       "signal": "hold",
       "signal_label": "持有观察",
       "signal_tier": "历史位置 50%~75%（不主动补仓，也未触及 75% 止盈线）",
       "confidence": "low",
-      "consecutive_fall_days": 1,
-      "rebound_from_recent_low_pct": 1.18,
+      "consecutive_fall_days": 0,
+      "rebound_from_recent_low_pct": 1.59,
       "next_up": {
         "at_pct": 65.0,
-        "distance_pp": 9.89,
+        "distance_pp": 8.56,
         "effect": "进入65%~70%定投缓冲带（恢复须复核，不自动恢复）"
       },
       "next_down": {
         "at_pct": 50.0,
-        "distance_pp": 5.11,
+        "distance_pp": 6.44,
         "effect": "进入补仓区（35%~50% 方向档）"
       },
       "take_profit": {
@@ -1067,7 +1046,7 @@
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 6.2,
+        "valuation_score": 5.9,
         "reason": "未进入补仓分层，正常持有",
         "match_level": "proxy",
         "benchmark_index_name": "恒生指数",
@@ -1078,15 +1057,15 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "港股红利无对应指数，用恒生指数(HKHSI)宽基参考",
         "proxy_confidence": "Low"
       },
       "research": {
-        "research_score": 6.2,
+        "research_score": 5.9,
         "basis": "full",
         "confidence": "Low",
-        "conclusion": "中性偏便宜",
+        "conclusion": "中性偏贵",
         "remaining_gap": "计分维度齐全（PE/PB 历史分位 + 股息率数值）；股息率历史分位当前数据源不提供（A3 不做分位修正，不影响算分）",
         "dimensions_used": [
           "pe",
@@ -1100,25 +1079,25 @@
     {
       "fund_code": "023638",
       "fund_name": "国泰A股电网设备ETF联接A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "1.3869",
+      "nav_date": "2026-11-30",
+      "latest_nav": "1.4342",
       "data_status": "正常",
-      "historical_position_pct": 36.51,
-      "six_month_position_pct": 7.64,
+      "historical_position_pct": 39.9,
+      "six_month_position_pct": 12.57,
       "signal": "hold",
       "signal_label": "不补仓（估值偏贵或未确认）",
       "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.29，状态「观察」",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 5.58,
+      "rebound_from_recent_low_pct": 9.18,
       "next_up": {
         "at_pct": 50.0,
-        "distance_pp": 13.49,
+        "distance_pp": 10.1,
         "effect": "退出主动补仓区（≥50% 不补仓）"
       },
       "next_down": {
         "at_pct": 35.0,
-        "distance_pp": 1.51,
+        "distance_pp": 4.9,
         "effect": "进入更深补仓档（20%~35%）"
       },
       "take_profit": {
@@ -1127,7 +1106,7 @@
       "valuation": {
         "valuation_status": "待确认（近似指数，非跟踪标的）",
         "valuation_score": null,
-        "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 2.9 亦 < 7 分（单维度信号，不构成完整估值结论）",
+        "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 2.6 亦 < 7 分（单维度信号，不构成完整估值结论）",
         "match_level": "proxy",
         "benchmark_index_name": "中证电网设备主题指数",
         "gates_all_passed": false,
@@ -1137,12 +1116,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "真实跟踪恒生A股电网设备指数(HSCAUPG)，无可用公开估值源；以中证电网设备主题(931994)近似",
         "proxy_confidence": "Low"
       },
       "research": {
-        "research_score": 2.9,
+        "research_score": 2.6,
         "basis": "degraded_pe_only",
         "confidence": "Low",
         "conclusion": "偏贵（单维度）",
@@ -1158,34 +1137,34 @@
     {
       "fund_code": "024412",
       "fund_name": "华夏上证科创板人工智能ETF联接C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.8569",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.9010",
       "data_status": "正常",
-      "historical_position_pct": 18.67,
-      "six_month_position_pct": 18.67,
+      "historical_position_pct": 26.81,
+      "six_month_position_pct": 26.81,
       "signal": "hold",
       "signal_label": "不补仓（估值偏贵或未确认）",
-      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 6.72，状态「观察」",
+      "signal_tier": "V6.2 三关过滤未通过（C）：综合评分 5.83，状态「观察」",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 13.39,
+      "rebound_from_recent_low_pct": 19.23,
       "next_up": {
-        "at_pct": 20.0,
-        "distance_pp": 1.33,
-        "effect": "转入20%~35%档（方向信号）"
+        "at_pct": 35.0,
+        "distance_pp": 8.19,
+        "effect": "转入35%~50%档（方向信号）"
       },
       "next_down": {
-        "at_pct": 10.0,
-        "distance_pp": 8.67,
-        "effect": "进入大额补仓候选区（须先质量与风险复检）"
+        "at_pct": 20.0,
+        "distance_pp": 6.81,
+        "effect": "进入更深补仓档（10%~20%，仅严格评估）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 2.4,
-        "reason": "长期低位但估值评分 2.4 < 7：估值偏贵或基本面变化，不补仓",
+        "valuation_score": 2.1,
+        "reason": "长期低位但估值评分 2.1 < 7：估值偏贵或基本面变化，不补仓",
         "match_level": "proxy",
         "benchmark_index_name": "科创50",
         "gates_all_passed": false,
@@ -1195,12 +1174,12 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "科创板人工智能属科创板，用科创50(SH000688)近似",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 2.4,
+        "research_score": 2.1,
         "basis": "full",
         "confidence": "Medium",
         "conclusion": "偏贵",
@@ -1217,34 +1196,34 @@
     {
       "fund_code": "025491",
       "fund_name": "平安中证卫星产业指数C",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.7216",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.7612",
       "data_status": "正常",
-      "historical_position_pct": 6.18,
-      "six_month_position_pct": 11.17,
+      "historical_position_pct": 10.49,
+      "six_month_position_pct": 19.85,
       "signal": "add_position",
       "signal_label": "补仓候选",
-      "signal_tier": "5%~10%（大额补仓候选区，必须先做基金质量与风险复检）",
+      "signal_tier": "10%~20%（更严格评估风险，不因下跌自动加码）",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 8.56,
+      "rebound_from_recent_low_pct": 14.52,
       "next_up": {
-        "at_pct": 10.0,
-        "distance_pp": 3.82,
-        "effect": "脱离大额补仓候选区，转入10%~20%档"
+        "at_pct": 20.0,
+        "distance_pp": 9.51,
+        "effect": "转入20%~35%档（方向信号）"
       },
       "next_down": {
-        "at_pct": 5.0,
-        "distance_pp": 1.18,
-        "effect": "进入深跌特别档（<5% 极端超跌区，须最严格复核）"
+        "at_pct": 10.0,
+        "distance_pp": 0.49,
+        "effect": "进入大额补仓候选区（须先质量与风险复检）"
       },
       "take_profit": {
         "tier": "75% 以下 未启动止盈"
       },
       "valuation": {
-        "valuation_status": "低估",
-        "valuation_score": 8.1,
-        "reason": "三关全过（历史 6.18% < 50%、近 6 月 11.17% < 50%、估值 8.1 ≥ 7），综合评分 8.43",
+        "valuation_status": "合理",
+        "valuation_score": 7.6,
+        "reason": "三关全过（历史 10.49% < 50%、近 6 月 19.85% < 50%、估值 7.6 ≥ 7），综合评分 8.28",
         "match_level": "proxy",
         "benchmark_index_name": "中证军工",
         "gates_all_passed": true,
@@ -1254,15 +1233,15 @@
         "valuation_data_quality": "Medium",
         "valuation_execution_usable": "limited",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "卫星产业与军工交叉，用中证军工(SZ399967)主题近似",
         "proxy_confidence": "Medium"
       },
       "research": {
-        "research_score": 8.1,
+        "research_score": 7.6,
         "basis": "full",
         "confidence": "Medium",
-        "conclusion": "明显偏便宜",
+        "conclusion": "中性偏便宜",
         "remaining_gap": "计分维度齐全（PE/PB 历史分位 + 股息率数值）；股息率历史分位当前数据源不提供（A3 不做分位修正，不影响算分）",
         "dimensions_used": [
           "pe",
@@ -1276,20 +1255,20 @@
     {
       "fund_code": "100032",
       "fund_name": "富国中证红利指数增强A",
-      "nav_date": "2026-11-27",
-      "latest_nav": "0.9520",
+      "nav_date": "2026-11-30",
+      "latest_nav": "0.9510",
       "data_status": "正常",
-      "historical_position_pct": 4.42,
-      "six_month_position_pct": 57.43,
+      "historical_position_pct": 4.35,
+      "six_month_position_pct": 56.44,
       "signal": "hold",
       "signal_label": "价值观察仓（禁止大额补仓）",
-      "signal_tier": "V6.2 三关过滤未通过（B+C）：综合评分 5.61，状态「观察」",
+      "signal_tier": "V6.2 三关过滤未通过（B+C）：综合评分 5.64，状态「观察」",
       "confidence": "low",
-      "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 1.17,
+      "consecutive_fall_days": 1,
+      "rebound_from_recent_low_pct": 1.06,
       "next_up": {
         "at_pct": 5.0,
-        "distance_pp": 0.58,
+        "distance_pp": 0.65,
         "effect": "脱离深跌特别档（<5%），转入5%~10%档"
       },
       "next_down": null,
@@ -1298,8 +1277,8 @@
       },
       "valuation": {
         "valuation_status": "偏高",
-        "valuation_score": 2.7,
-        "reason": "长期低位但近 6 个月位置 57.43% ≥ 50%：近期已反弹，禁止直接大额补仓，转价值观察仓；长期低位但估值评分 2.7 < 7：估值偏贵或基本面变化，不补仓",
+        "valuation_score": 2.8,
+        "reason": "长期低位但近 6 个月位置 56.44% ≥ 50%：近期已反弹，禁止直接大额补仓，转价值观察仓；长期低位但估值评分 2.8 < 7：估值偏贵或基本面变化，不补仓",
         "match_level": "exact",
         "benchmark_index_name": "中证红利",
         "gates_all_passed": false,
@@ -1309,12 +1288,12 @@
         "valuation_data_quality": "High",
         "valuation_execution_usable": "yes",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
       "research": {
-        "research_score": 2.7,
+        "research_score": 2.8,
         "basis": "full",
         "confidence": "High",
         "conclusion": "偏贵",
@@ -1331,25 +1310,25 @@
     {
       "fund_code": "270042",
       "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2026-11-26",
-      "latest_nav": "7.1072",
+      "nav_date": "2026-11-27",
+      "latest_nav": "7.2900",
       "data_status": "正常",
-      "historical_position_pct": 80.66,
-      "six_month_position_pct": 15.36,
+      "historical_position_pct": 83.04,
+      "six_month_position_pct": 25.77,
       "signal": "take_profit",
       "signal_label": "止盈候选",
       "signal_tier": "累计止盈 80%~85% 档：累计目标 20%",
       "confidence": "high",
       "consecutive_fall_days": 0,
-      "rebound_from_recent_low_pct": 3.94,
+      "rebound_from_recent_low_pct": 6.61,
       "next_up": {
         "at_pct": 85.0,
-        "distance_pp": 4.34,
+        "distance_pp": 1.96,
         "effect": "进入累计止盈第二档"
       },
       "next_down": {
         "at_pct": 75.0,
-        "distance_pp": 5.66,
+        "distance_pp": 8.04,
         "effect": "退出累计止盈模式"
       },
       "take_profit": {
@@ -1357,8 +1336,8 @@
       },
       "valuation": {
         "valuation_status": "合理",
-        "valuation_score": 7.1,
-        "reason": "历史位置 80.66% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+        "valuation_score": 6.8,
+        "reason": "历史位置 83.04% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
         "match_level": "exact",
         "benchmark_index_name": "纳指100",
         "gates_all_passed": false,
@@ -1368,12 +1347,12 @@
         "valuation_data_quality": "High",
         "valuation_execution_usable": "yes",
         "valuation_dimensions_available": "pe,pb,dividend_yield",
-        "valuation_data_time": "2026-11-27 15:00",
+        "valuation_data_time": "2026-11-30 15:00",
         "valuation_proxy_basis": "",
         "proxy_confidence": ""
       },
       "research": {
-        "research_score": 7.1,
+        "research_score": 6.8,
         "basis": "full",
         "confidence": "High",
         "conclusion": "中性偏便宜",
