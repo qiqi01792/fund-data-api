@@ -1,6 +1,6 @@
 {
   "schema": "api_capacity/v1",
-  "generated_at": "2026-12-03 11:51:13",
+  "generated_at": "2026-12-04 11:03:15",
   "policy": {
     "hard_chars": 100000,
     "hard_bytes": 97280,
@@ -19,8 +19,8 @@
   },
   "worst_endpoint": {
     "rel": "api/valuation.json",
-    "bytes": 95814,
-    "chars": 72940,
+    "bytes": 95785,
+    "chars": 72923,
     "bytes_pct": 98.5,
     "chars_pct": 72.9,
     "status": "watch"
@@ -36,8 +36,8 @@
     },
     {
       "rel": "api/valuation.json",
-      "bytes": 95814,
-      "chars": 72940,
+      "bytes": 95785,
+      "chars": 72923,
       "bytes_pct": 98.5,
       "chars_pct": 72.9,
       "status": "watch"
@@ -52,24 +52,24 @@
     },
     {
       "rel": "api/signals.json",
-      "bytes": 78374,
-      "chars": 67138,
-      "bytes_pct": 80.6,
-      "chars_pct": 67.1,
+      "bytes": 78832,
+      "chars": 67528,
+      "bytes_pct": 81.0,
+      "chars_pct": 67.5,
       "status": "watch"
     },
     {
       "rel": "api/performance.json",
-      "bytes": 77947,
-      "chars": 77041,
+      "bytes": 77922,
+      "chars": 77016,
       "bytes_pct": 80.1,
       "chars_pct": 77.0,
       "status": "watch"
     },
     {
       "rel": "api/signals_brief.json",
-      "bytes": 54869,
-      "chars": 44640,
+      "bytes": 54842,
+      "chars": 44631,
       "bytes_pct": 56.4,
       "chars_pct": 44.6,
       "status": "ok"
