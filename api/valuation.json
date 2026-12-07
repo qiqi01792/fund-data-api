@@ -1,8 +1,8 @@
 {
   "schema": "fund_valuation/v1",
   "readonly": true,
-  "generated_at": "2026-12-04 11:03:14",
-  "as_of_nav_date": "2026-12-03",
+  "generated_at": "2026-12-07 15:11:40",
+  "as_of_nav_date": "2026-12-04",
   "rules_version": "V6.3",
   "module": "V6.2 双分位 + 估值价值确认层（第三维：估值价值确认）",
   "data_source": "蛋卷指数估值接口（PE/PB/PE 历史分位/PB 历史分位/ROE/股息率），由 05_更新程序/fetch_valuation.py 抓取写入 02_基金状态台账/fund_valuation.csv",
@@ -51,10 +51,10 @@
       "fund_type": "商品/指数",
       "industry": "黄金",
       "rating": "B",
-      "historical_position_pct": 53.02,
+      "historical_position_pct": 52.74,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 11.36,
+      "six_month_position_pct": 10.26,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "不适用",
@@ -125,13 +125,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 53.02,
+          "actual_pct": 52.74,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 11.36,
+          "actual_pct": 10.26,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -155,32 +155,32 @@
       "fund_type": "指数",
       "industry": "有色金属(周期)",
       "rating": "C",
-      "historical_position_pct": 39.31,
+      "historical_position_pct": 36.58,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 13.56,
+      "six_month_position_pct": 7.69,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "待确认（仅 PE 口径，缺 PB）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "000819",
       "benchmark_index_name": "中证申万有色金属指数",
       "match_level": "exact",
-      "pe": 11.97,
+      "pe": 11.49,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.0611,
+      "pe_percentile": 0.0412,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 9.4（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 9.6（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "partial",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -191,7 +191,7 @@
       "proxy_confidence": "",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 9.4,
+        "research_score": 9.6,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
@@ -200,7 +200,7 @@
         "conclusion": "明显偏便宜（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 9.39 = 10 − (0.6×PE历史分位6.11% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 9.59 = 10 − (0.6×PE历史分位4.12% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "signal_type": "single_dimension",
         "signal_type_label": "单维度估值信号",
         "scope_limit": "单维度信号 + 强周期行业（有色金属）：低 PE 分位可能是盈利高点导致 PE 被动压缩，不必然代表便宜；缺 PB 无法交叉验证 ⇒ 该分数只作『单维度偏便宜信号』观察，不得单独认定为『明显低估』。",
@@ -218,13 +218,13 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 39.31,
+          "actual_pct": 36.58,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 13.56,
+          "actual_pct": 7.69,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -232,7 +232,7 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 9.4 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 9.6 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
         }
       },
       "gates_all_passed": false,
@@ -241,8 +241,8 @@
       ],
       "composite_score": 6.29,
       "status": "观察",
-      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 9.4 反而 ≥ 7 分（单维度信号，不构成完整估值结论），但执行口径缺维度、第三关仍不通过，补齐后才能定案",
-      "valuation_note": "基金全称『南方中证申万有色金属…ETF联接』；中证官网 queryByIndexCode 反查确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=11.9700）；分位按该指数近 10 年 PE 历史自算（窗口样本 2569 个交易日，全历史 3831 个，起 20110708）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 9.6 反而 ≥ 7 分（单维度信号，不构成完整估值结论），但执行口径缺维度、第三关仍不通过，补齐后才能定案",
+      "valuation_note": "基金全称『南方中证申万有色金属…ETF联接』；中证官网 queryByIndexCode 反查确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=11.4900）；分位按该指数近 10 年 PE 历史自算（窗口样本 2570 个交易日，全历史 3832 个，起 20110708）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "005984",
@@ -250,12 +250,12 @@
       "fund_type": "混合(固收+)",
       "industry": "稳健固收+",
       "rating": "B",
-      "historical_position_pct": 83.83,
+      "historical_position_pct": 81.43,
       "historical_zone": "高位区域",
       "historical_score": 1.0,
-      "six_month_position_pct": 37.73,
-      "six_month_zone": "正常",
-      "six_month_score": 6.0,
+      "six_month_position_pct": 27.28,
+      "six_month_zone": "近期低位",
+      "six_month_score": 8.0,
       "valuation_status": "不适用",
       "valuation_score": null,
       "valuation_source": "",
@@ -323,13 +323,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 83.83,
+          "actual_pct": 81.43,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 37.73,
+          "actual_pct": 27.28,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -344,9 +344,9 @@
       "cases": [
         "D"
       ],
-      "composite_score": 3.14,
+      "composite_score": 4.0,
       "status": "正常持有",
-      "reason": "历史位置 83.83% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+      "reason": "历史位置 81.43% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
       "valuation_note": "固收+主动混合：不适用股票估值体系"
     },
     {
@@ -355,10 +355,10 @@
       "fund_type": "债券",
       "industry": "利率债",
       "rating": "A",
-      "historical_position_pct": 86.9,
+      "historical_position_pct": 86.98,
       "historical_zone": "高位区域",
       "historical_score": 1.0,
-      "six_month_position_pct": 31.7,
+      "six_month_position_pct": 32.08,
       "six_month_zone": "正常",
       "six_month_score": 6.0,
       "valuation_status": "不适用",
@@ -429,13 +429,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 86.9,
+          "actual_pct": 86.98,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 31.7,
+          "actual_pct": 32.08,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -452,7 +452,7 @@
       ],
       "composite_score": 3.14,
       "status": "正常持有",
-      "reason": "历史位置 86.90% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+      "reason": "历史位置 86.98% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
       "valuation_note": "债券基金：不适用股票估值体系"
     },
     {
@@ -461,24 +461,24 @@
       "fund_type": "混合(主动)",
       "industry": "红利",
       "rating": "B",
-      "historical_position_pct": 69.25,
+      "historical_position_pct": 69.34,
       "historical_zone": "偏高区域",
       "historical_score": 3.0,
-      "six_month_position_pct": 41.5,
+      "six_month_position_pct": 42.06,
       "six_month_zone": "正常",
       "six_month_score": 6.0,
       "valuation_status": "偏高",
       "valuation_score": 2.8,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SH000922",
       "benchmark_index_name": "中证红利",
       "match_level": "proxy",
-      "pe": 9.2093,
-      "pb": 0.8954,
-      "dividend_yield": 0.0445,
-      "pe_percentile": 0.876,
-      "pb_percentile": 0.6004,
+      "pe": 9.2729,
+      "pb": 0.9016,
+      "dividend_yield": 0.0442,
+      "pe_percentile": 0.8812,
+      "pb_percentile": 0.6144,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -486,7 +486,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -528,13 +528,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 69.25,
+          "actual_pct": 69.34,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 41.5,
+          "actual_pct": 42.06,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -550,8 +550,8 @@
       ],
       "composite_score": 3.84,
       "status": "正常持有",
-      "reason": "历史位置 69.25% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
-      "valuation_note": "主动红利风格基金，非跟踪指数，仅作主题参考；基础分 2.3 = 10 − (0.6×PE分位87.6% + 0.4×PB分位60.0%)×10（按已有维度归一化）；红利类股息率 4.45% 修正 +0.5"
+      "reason": "历史位置 69.34% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+      "valuation_note": "主动红利风格基金，非跟踪指数，仅作主题参考；基础分 2.3 = 10 − (0.6×PE分位88.1% + 0.4×PB分位61.4%)×10（按已有维度归一化）；红利类股息率 4.42% 修正 +0.5"
     },
     {
       "fund_code": "007301",
@@ -559,24 +559,24 @@
       "fund_type": "指数",
       "industry": "半导体设备",
       "rating": "C",
-      "historical_position_pct": 49.42,
+      "historical_position_pct": 47.85,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 18.75,
+      "six_month_position_pct": 16.23,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "合理",
-      "valuation_score": 5.3,
+      "valuation_score": 5.6,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "CSI930652",
       "benchmark_index_name": "中证电子",
       "match_level": "proxy",
-      "pe": 37.1706,
-      "pb": 4.8881,
-      "dividend_yield": 0.0077,
-      "pe_percentile": 0.238,
-      "pb_percentile": 0.8084,
+      "pe": 36.0367,
+      "pb": 4.7391,
+      "dividend_yield": 0.008,
+      "pe_percentile": 0.2172,
+      "pb_percentile": 0.7756,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -584,7 +584,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -595,7 +595,7 @@
       "proxy_confidence": "Medium",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 5.3,
+        "research_score": 5.6,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -626,19 +626,19 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 49.42,
+          "actual_pct": 47.85,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 18.75,
+          "actual_pct": 16.23,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": false,
           "threshold_score": 7.0,
-          "actual_score": 5.3,
+          "actual_score": 5.6,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
@@ -646,10 +646,10 @@
       "cases": [
         "C"
       ],
-      "composite_score": 5.99,
+      "composite_score": 6.08,
       "status": "观察",
-      "reason": "长期低位但估值评分 5.3 < 7：估值偏贵或基本面变化，不补仓",
-      "valuation_note": "半导体设备属电子大类，主题近似；基础分 5.3 = 10 − (0.6×PE分位23.8% + 0.4×PB分位80.8%)×10（按已有维度归一化）"
+      "reason": "长期低位但估值评分 5.6 < 7：估值偏贵或基本面变化，不补仓",
+      "valuation_note": "半导体设备属电子大类，主题近似；基础分 5.6 = 10 − (0.6×PE分位21.7% + 0.4×PB分位77.6%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "007345",
@@ -657,24 +657,24 @@
       "fund_type": "混合(主动)",
       "industry": "科技创新",
       "rating": "C",
-      "historical_position_pct": 59.61,
+      "historical_position_pct": 57.7,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 17.32,
+      "six_month_position_pct": 13.4,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "合理",
-      "valuation_score": 7.6,
+      "valuation_score": 7.9,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "CSI931087",
       "benchmark_index_name": "科技龙头",
       "match_level": "proxy",
-      "pe": 30.339,
-      "pb": 5.2365,
-      "dividend_yield": 0.0078,
-      "pe_percentile": 0.0801,
-      "pb_percentile": 0.4757,
+      "pe": 29.321,
+      "pb": 5.061,
+      "dividend_yield": 0.0081,
+      "pe_percentile": 0.0635,
+      "pb_percentile": 0.4317,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -682,7 +682,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -693,7 +693,7 @@
       "proxy_confidence": "Low",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 7.6,
+        "research_score": 7.9,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -724,28 +724,28 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 59.61,
+          "actual_pct": 57.7,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 17.32,
+          "actual_pct": 13.4,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": true,
           "threshold_score": 7.0,
-          "actual_score": 7.6,
+          "actual_score": 7.9,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
       "gates_all_passed": false,
       "cases": [],
-      "composite_score": 6.68,
+      "composite_score": 6.77,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "主动科技创新，宽主题参考；基础分 7.6 = 10 − (0.6×PE分位8.0% + 0.4×PB分位47.6%)×10（按已有维度归一化）"
+      "valuation_note": "主动科技创新，宽主题参考；基础分 7.9 = 10 − (0.6×PE分位6.3% + 0.4×PB分位43.2%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "007817",
@@ -753,24 +753,24 @@
       "fund_type": "指数",
       "industry": "通信设备",
       "rating": "B",
-      "historical_position_pct": 42.44,
+      "historical_position_pct": 38.89,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 15.98,
+      "six_month_position_pct": 10.78,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "合理",
-      "valuation_score": 6.7,
+      "valuation_score": 7.4,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "CSI931079",
       "benchmark_index_name": "5G通讯",
       "match_level": "proxy",
-      "pe": 26.2754,
-      "pb": 4.2533,
-      "dividend_yield": 0.0094,
-      "pe_percentile": 0.1388,
-      "pb_percentile": 0.6047,
+      "pe": 24.6867,
+      "pb": 3.9939,
+      "dividend_yield": 0.01,
+      "pe_percentile": 0.0715,
+      "pb_percentile": 0.5528,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -778,7 +778,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -789,7 +789,7 @@
       "proxy_confidence": "Medium",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 6.7,
+        "research_score": 7.4,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -820,30 +820,30 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 42.44,
+          "actual_pct": 38.89,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 15.98,
+          "actual_pct": 10.78,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
-          "pass": false,
+          "pass": true,
           "threshold_score": 7.0,
-          "actual_score": 6.7,
+          "actual_score": 7.4,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
-      "gates_all_passed": false,
+      "gates_all_passed": true,
       "cases": [
-        "C"
+        "A"
       ],
-      "composite_score": 6.41,
-      "status": "观察",
-      "reason": "长期低位但估值评分 6.7 < 7：估值偏贵或基本面变化，不补仓",
-      "valuation_note": "通信设备与 5G 通讯主题近似；基础分 6.7 = 10 − (0.6×PE分位13.9% + 0.4×PB分位60.5%)×10（按已有维度归一化）"
+      "composite_score": 6.62,
+      "status": "允许补仓",
+      "reason": "三关全过（历史 38.89% < 50%、近 6 月 10.78% < 50%、估值 7.4 ≥ 7），综合评分 6.62",
+      "valuation_note": "通信设备与 5G 通讯主题近似；基础分 7.4 = 10 − (0.6×PE分位7.1% + 0.4×PB分位55.3%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "010056",
@@ -851,10 +851,10 @@
       "fund_type": "债券(持有期)",
       "industry": "稳健固收+",
       "rating": "B",
-      "historical_position_pct": 93.33,
+      "historical_position_pct": 93.05,
       "historical_zone": "高位区域",
       "historical_score": 1.0,
-      "six_month_position_pct": 20.65,
+      "six_month_position_pct": 17.39,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "不适用",
@@ -924,13 +924,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 93.33,
+          "actual_pct": 93.05,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 20.65,
+          "actual_pct": 17.39,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -947,7 +947,7 @@
       ],
       "composite_score": 4.0,
       "status": "正常持有",
-      "reason": "历史位置 93.33% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+      "reason": "历史位置 93.05% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
       "valuation_note": "债券持有期产品：不适用股票估值体系"
     },
     {
@@ -956,32 +956,32 @@
       "fund_type": "指数",
       "industry": "电力公用事业",
       "rating": "B",
-      "historical_position_pct": 47.11,
+      "historical_position_pct": 44.91,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 11.76,
+      "six_month_position_pct": 8.6,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "待确认（仅 PE 口径，缺 PB）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "H30199",
       "benchmark_index_name": "中证全指电力公用事业指数",
       "match_level": "exact",
-      "pe": 22.52,
+      "pe": 22.44,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.9303,
+      "pe_percentile": 0.9167,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 0.7（degraded_pe_only，置信度 Medium）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 0.8（degraded_pe_only，置信度 Medium）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "partial",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -992,7 +992,7 @@
       "proxy_confidence": "",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 0.7,
+        "research_score": 0.8,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
@@ -1001,7 +1001,7 @@
         "conclusion": "明显偏贵（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 0.70 = 10 − (0.6×PE历史分位93.03% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 0.83 = 10 − (0.6×PE历史分位91.67% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "signal_type": "single_dimension",
         "signal_type_label": "单维度估值信号",
         "scope_limit": "只有一个估值维度（缺 PB 历史分位）⇒ 只反映盈利端（PE）判断，缺净资产端（PB）交叉验证；不得称为完整估值结论，也不得单独作为『明显低估/明显高估』的依据。",
@@ -1016,13 +1016,13 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 47.11,
+          "actual_pct": 44.91,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 11.76,
+          "actual_pct": 8.6,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1030,7 +1030,7 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 0.7 < 7（单维度信号，不构成完整估值结论）"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 0.8 < 7（单维度信号，不构成完整估值结论）"
         }
       },
       "gates_all_passed": false,
@@ -1039,8 +1039,8 @@
       ],
       "composite_score": 6.29,
       "status": "观察",
-      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 0.7 亦 < 7 分（单维度信号，不构成完整估值结论）",
-      "valuation_note": "基金业绩基准『中证全指电力公用事业指数收益率×95%』；官网确认 H30199 全称一致；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=22.5200）；分位按该指数近 10 年 PE 历史自算（窗口样本 2569 个交易日，全历史 3408 个，起 20130628）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 0.8 亦 < 7 分（单维度信号，不构成完整估值结论）",
+      "valuation_note": "基金业绩基准『中证全指电力公用事业指数收益率×95%』；官网确认 H30199 全称一致；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=22.4400）；分位按该指数近 10 年 PE 历史自算（窗口样本 2570 个交易日，全历史 3409 个，起 20130628）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "017854",
@@ -1048,32 +1048,32 @@
       "fund_type": "指数",
       "industry": "云计算",
       "rating": "C",
-      "historical_position_pct": 58.58,
+      "historical_position_pct": 56.34,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 41.49,
+      "six_month_position_pct": 36.42,
       "six_month_zone": "正常",
       "six_month_score": 6.0,
       "valuation_status": "待确认（仅 PE 口径，缺 PB）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "930851",
       "benchmark_index_name": "中证云计算与大数据主题指数",
       "match_level": "exact",
-      "pe": 30.25,
+      "pe": 28.84,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.1514,
+      "pe_percentile": 0.1039,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 8.5（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 9.0（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "partial",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -1084,7 +1084,7 @@
       "proxy_confidence": "",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 8.5,
+        "research_score": 9.0,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
@@ -1093,7 +1093,7 @@
         "conclusion": "明显偏便宜（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 8.49 = 10 − (0.6×PE历史分位15.14% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 8.96 = 10 − (0.6×PE历史分位10.39% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "signal_type": "single_dimension",
         "signal_type_label": "单维度估值信号",
         "scope_limit": "只有一个估值维度（缺 PB 历史分位）⇒ 只反映盈利端（PE）判断，缺净资产端（PB）交叉验证；不得称为完整估值结论，也不得单独作为『明显低估/明显高估』的依据。",
@@ -1108,13 +1108,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 58.58,
+          "actual_pct": 56.34,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 41.49,
+          "actual_pct": 36.42,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1122,7 +1122,7 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 8.5 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 9.0 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
         }
       },
       "gates_all_passed": false,
@@ -1130,7 +1130,7 @@
       "composite_score": 5.43,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "基金全称『易方达中证云计算与大数据主题…联接』；官网确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=30.2500）；分位按该指数近 10 年 PE 历史自算（窗口样本 2569 个交易日，全历史 2671 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "valuation_note": "基金全称『易方达中证云计算与大数据主题…联接』；官网确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=28.8400）；分位按该指数近 10 年 PE 历史自算（窗口样本 2570 个交易日，全历史 2672 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "017999",
@@ -1138,24 +1138,24 @@
       "fund_type": "混合",
       "industry": "平衡配置",
       "rating": "B",
-      "historical_position_pct": 55.36,
+      "historical_position_pct": 53.58,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 15.0,
+      "six_month_position_pct": 9.62,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "合理",
-      "valuation_score": 4.9,
+      "valuation_score": 5.1,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SH000300",
       "benchmark_index_name": "沪深300",
       "match_level": "proxy",
-      "pe": 13.5778,
-      "pb": 1.3484,
-      "dividend_yield": 0.0297,
-      "pe_percentile": 0.6892,
-      "pb_percentile": 0.2368,
+      "pe": 13.501,
+      "pb": 1.3408,
+      "dividend_yield": 0.03,
+      "pe_percentile": 0.6692,
+      "pb_percentile": 0.2168,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1163,7 +1163,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1174,7 +1174,7 @@
       "proxy_confidence": "Low",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 4.9,
+        "research_score": 5.1,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -1205,28 +1205,28 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 55.36,
+          "actual_pct": 53.58,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 15.0,
+          "actual_pct": 9.62,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": false,
           "threshold_score": 7.0,
-          "actual_score": 4.9,
+          "actual_score": 5.1,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
       "gates_all_passed": false,
       "cases": [],
-      "composite_score": 5.87,
+      "composite_score": 5.93,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "主动平衡混合，用宽基作参考；基础分 4.9 = 10 − (0.6×PE分位68.9% + 0.4×PB分位23.7%)×10（按已有维度归一化）"
+      "valuation_note": "主动平衡混合，用宽基作参考；基础分 5.1 = 10 − (0.6×PE分位66.9% + 0.4×PB分位21.7%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "018125",
@@ -1234,32 +1234,32 @@
       "fund_type": "混合(主动)",
       "industry": "高端制造",
       "rating": "B",
-      "historical_position_pct": 64.07,
+      "historical_position_pct": 61.43,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 51.62,
-      "six_month_zone": "近期偏高",
-      "six_month_score": 4.0,
+      "six_month_position_pct": 45.66,
+      "six_month_zone": "正常",
+      "six_month_score": 6.0,
       "valuation_status": "待确认（近似指数，非跟踪标的）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "930850",
       "benchmark_index_name": "中证智能制造主题指数",
       "match_level": "proxy",
-      "pe": 33.01,
+      "pe": 32.01,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.6111,
+      "pe_percentile": 0.579,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 3.9（degraded_pe_only，置信度 Low）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 4.2（degraded_pe_only，置信度 Low）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Low",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "no",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -1270,16 +1270,16 @@
       "proxy_confidence": "Low",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 3.9,
+        "research_score": 4.2,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
         ],
         "confidence": "Low",
-        "conclusion": "偏贵（单维度）",
+        "conclusion": "中性偏贵（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 3.89 = 10 − (0.6×PE历史分位61.11% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 4.21 = 10 − (0.6×PE历史分位57.90% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "confidence_detail": {
           "data_quality": "Low",
           "proxy_confidence": "Low",
@@ -1289,7 +1289,7 @@
         "signal_type": "single_dimension",
         "signal_type_label": "单维度估值信号",
         "scope_limit": "只有一个估值维度（缺 PB 历史分位）⇒ 只反映盈利端（PE）判断，缺净资产端（PB）交叉验证；不得称为完整估值结论，也不得单独作为『明显低估/明显高估』的依据。",
-        "conclusion_qualified": "偏贵 —— 仅为单维度信号（缺 PB 历史分位），未含净资产端交叉验证，不构成完整估值结论"
+        "conclusion_qualified": "中性偏贵 —— 仅为单维度信号（缺 PB 历史分位），未含净资产端交叉验证，不构成完整估值结论"
       },
       "weights": {
         "historical": 0.4,
@@ -1300,13 +1300,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 64.07,
+          "actual_pct": 61.43,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
-          "pass": false,
+          "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 51.62,
+          "actual_pct": 45.66,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1314,15 +1314,15 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 3.9 < 7（单维度信号，不构成完整估值结论）"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 4.2 < 7（单维度信号，不构成完整估值结论）"
         }
       },
       "gates_all_passed": false,
       "cases": [],
-      "composite_score": 4.57,
+      "composite_score": 5.43,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "主动混合基金，无跟踪标的；业绩基准含『中证智能制造主题指数×60%』，仅作主题参考；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=33.0100）；分位按该指数近 10 年 PE 历史自算（窗口样本 2569 个交易日，全历史 2671 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "valuation_note": "主动混合基金，无跟踪标的；业绩基准含『中证智能制造主题指数×60%』，仅作主题参考；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=32.0100）；分位按该指数近 10 年 PE 历史自算（窗口样本 2570 个交易日，全历史 2672 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "019869",
@@ -1330,32 +1330,32 @@
       "fund_type": "指数",
       "industry": "云计算与大数据",
       "rating": "C",
-      "historical_position_pct": 57.58,
+      "historical_position_pct": 55.41,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 41.42,
+      "six_month_position_pct": 36.57,
       "six_month_zone": "正常",
       "six_month_score": 6.0,
       "valuation_status": "待确认（仅 PE 口径，缺 PB）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "930851",
       "benchmark_index_name": "中证云计算与大数据主题指数",
       "match_level": "exact",
-      "pe": 30.25,
+      "pe": 28.84,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.1514,
+      "pe_percentile": 0.1039,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 8.5（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 9.0（degraded_pe_only，置信度 Medium）≥ 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；但执行口径缺 PB 维度、估值评分无法确认，第三关仍不通过（pass=false，阈值与判定逻辑未改）。补齐 PB 后才能定案。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "partial",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -1366,7 +1366,7 @@
       "proxy_confidence": "",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 8.5,
+        "research_score": 9.0,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
@@ -1375,7 +1375,7 @@
         "conclusion": "明显偏便宜（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 8.49 = 10 − (0.6×PE历史分位15.14% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 8.96 = 10 − (0.6×PE历史分位10.39% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "signal_type": "single_dimension",
         "signal_type_label": "单维度估值信号",
         "scope_limit": "只有一个估值维度（缺 PB 历史分位）⇒ 只反映盈利端（PE）判断，缺净资产端（PB）交叉验证；不得称为完整估值结论，也不得单独作为『明显低估/明显高估』的依据。",
@@ -1390,13 +1390,13 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 57.58,
+          "actual_pct": 55.41,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 41.42,
+          "actual_pct": 36.57,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1404,7 +1404,7 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 8.5 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 9.0 ≥ 7（单维度信号，不构成完整估值结论），需补齐 PB 才能定案"
         }
       },
       "gates_all_passed": false,
@@ -1412,7 +1412,7 @@
       "composite_score": 5.43,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "基金全称『华夏中证云计算与大数据主题…联接』；官网确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=30.2500）；分位按该指数近 10 年 PE 历史自算（窗口样本 2569 个交易日，全历史 2671 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "valuation_note": "基金全称『华夏中证云计算与大数据主题…联接』；官网确认；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=28.8400）；分位按该指数近 10 年 PE 历史自算（窗口样本 2570 个交易日，全历史 2672 个，起 20160705）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "020670",
@@ -1420,24 +1420,24 @@
       "fund_type": "指数",
       "industry": "科创板芯片",
       "rating": "C",
-      "historical_position_pct": 51.97,
+      "historical_position_pct": 50.47,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 23.32,
+      "six_month_position_pct": 20.92,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "偏高",
-      "valuation_score": 2.2,
+      "valuation_score": 2.6,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SH000688",
       "benchmark_index_name": "科创50",
       "match_level": "proxy",
-      "pe": 102.1048,
-      "pb": 6.8757,
-      "dividend_yield": 0.0027,
-      "pe_percentile": 0.7731,
-      "pb_percentile": 0.7832,
+      "pe": 100.4791,
+      "pb": 6.5153,
+      "dividend_yield": 0.0029,
+      "pe_percentile": 0.7679,
+      "pb_percentile": 0.6893,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1445,7 +1445,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1454,9 +1454,9 @@
       "selection_reason": "单一来源，无第二可比来源；按 tier_2 采信",
       "valuation_proxy_basis": "科创板芯片属科创板，用科创50(SH000688)近似",
       "proxy_confidence": "Medium",
-      "data_refresh_changed_result": "",
+      "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 2.2,
+        "research_score": 2.6,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -1487,28 +1487,28 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 51.97,
+          "actual_pct": 50.47,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 23.32,
+          "actual_pct": 20.92,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": false,
           "threshold_score": 7.0,
-          "actual_score": 2.2,
+          "actual_score": 2.6,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
       "gates_all_passed": false,
       "cases": [],
-      "composite_score": 5.06,
+      "composite_score": 5.18,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "科创板芯片属科创板，用科创50 近似；基础分 2.2 = 10 − (0.6×PE分位77.3% + 0.4×PB分位78.3%)×10（按已有维度归一化）"
+      "valuation_note": "科创板芯片属科创板，用科创50 近似；基础分 2.6 = 10 − (0.6×PE分位76.8% + 0.4×PB分位68.9%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "022274",
@@ -1516,24 +1516,24 @@
       "fund_type": "指数",
       "industry": "港股红利",
       "rating": "A",
-      "historical_position_pct": 56.73,
+      "historical_position_pct": 52.95,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 37.93,
-      "six_month_zone": "正常",
-      "six_month_score": 6.0,
+      "six_month_position_pct": 29.76,
+      "six_month_zone": "近期低位",
+      "six_month_score": 8.0,
       "valuation_status": "偏高",
-      "valuation_score": 6.2,
+      "valuation_score": 6.5,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "HKHSI",
       "benchmark_index_name": "恒生指数",
       "match_level": "proxy",
-      "pe": 10.141,
-      "pb": 1.0224,
-      "dividend_yield": 0.039,
-      "pe_percentile": 0.4008,
-      "pb_percentile": 0.3416,
+      "pe": 10.0197,
+      "pb": 1.0102,
+      "dividend_yield": 0.0376,
+      "pe_percentile": 0.3676,
+      "pb_percentile": 0.3156,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1541,7 +1541,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1552,7 +1552,7 @@
       "proxy_confidence": "Low",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 6.2,
+        "research_score": 6.5,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -1583,28 +1583,28 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 56.73,
+          "actual_pct": 52.95,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 37.93,
+          "actual_pct": 29.76,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": false,
           "threshold_score": 7.0,
-          "actual_score": 6.2,
+          "actual_score": 6.5,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
       "gates_all_passed": false,
       "cases": [],
-      "composite_score": 5.66,
+      "composite_score": 6.35,
       "status": "正常持有",
       "reason": "未进入补仓分层，正常持有",
-      "valuation_note": "港股红利，数据源无港股通高股息指数，用港股宽基参考；基础分 6.2 = 10 − (0.6×PE分位40.1% + 0.4×PB分位34.2%)×10（按已有维度归一化）；红利类股息率 3.90% 修正 +0.0"
+      "valuation_note": "港股红利，数据源无港股通高股息指数，用港股宽基参考；基础分 6.5 = 10 − (0.6×PE分位36.8% + 0.4×PB分位31.6%)×10（按已有维度归一化）；红利类股息率 3.76% 修正 +0.0"
     },
     {
       "fund_code": "023638",
@@ -1612,32 +1612,32 @@
       "fund_type": "指数",
       "industry": "电网设备",
       "rating": "B",
-      "historical_position_pct": 39.98,
+      "historical_position_pct": 37.35,
       "historical_zone": "正常区域",
       "historical_score": 5.0,
-      "six_month_position_pct": 12.68,
+      "six_month_position_pct": 8.86,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "待确认（近似指数，非跟踪标的）",
       "valuation_score": null,
       "valuation_source": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "931994",
       "benchmark_index_name": "中证电网设备主题指数",
       "match_level": "proxy",
-      "pe": 25.45,
+      "pe": 24.82,
       "pb": null,
       "dividend_yield": null,
-      "pe_percentile": 0.7377,
+      "pe_percentile": 0.7134,
       "pb_percentile": null,
       "dividend_yield_percentile": null,
       "valuation_missing": true,
       "valuation_missing_reason": "data_unavailable",
-      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 2.6（degraded_pe_only，置信度 Low）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
+      "valuation_missing_detail": "估值数据不完整（缺 PB 维度）：执行口径估值评分缺失，按 V6.2 附则 A4 第三关不通过；研究口径降级评分 2.9（degraded_pe_only，置信度 Low）< 7 分 ⇒ 仅为单维度信号，不构成完整估值结论；研究结论已给出，不因缺数据而搁置。缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "中证指数官网(csindex)｜PE历史自算分位(近10年)",
       "source_2": "",
@@ -1648,7 +1648,7 @@
       "proxy_confidence": "Low",
       "data_refresh_changed_result": "",
       "research_layer": {
-        "research_score": 2.6,
+        "research_score": 2.9,
         "basis": "degraded_pe_only",
         "dimensions_used": [
           "pe"
@@ -1657,7 +1657,7 @@
         "conclusion": "偏贵（单维度）",
         "remaining_gap": "缺 PB 历史分位、股息率（当前数据源不提供；补齐后才能执行口径计分）",
         "usable_for_add_position": false,
-        "note": "降级算分：基础分 2.62 = 10 − (0.6×PE历史分位73.77% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
+        "note": "降级算分：基础分 2.87 = 10 − (0.6×PE历史分位71.34% + 0.4×PB历史分位缺失)×10（按已有维度归一化，即 A3 原式的降级适用）；研究口径评分只用于估值质量分析与结论方向，不参与第三关、不构成补仓资格；补仓资格仍由 V6.3 三关独立判定（研究 ≠ 补仓资格）",
         "confidence_detail": {
           "data_quality": "Medium",
           "proxy_confidence": "Low",
@@ -1678,13 +1678,13 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 39.98,
+          "actual_pct": 37.35,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 12.68,
+          "actual_pct": 8.86,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1692,7 +1692,7 @@
           "threshold_score": 7.0,
           "actual_score": null,
           "label": "第三关：估值评分 ≥ 7 分",
-          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 2.6 < 7（单维度信号，不构成完整估值结论）"
+          "reason": "估值数据不完整（缺 PB）：执行分缺失 ⇒ 第三关不通过；研究口径降级分 2.9 < 7（单维度信号，不构成完整估值结论）"
         }
       },
       "gates_all_passed": false,
@@ -1701,8 +1701,8 @@
       ],
       "composite_score": 6.29,
       "status": "观察",
-      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 2.6 亦 < 7 分（单维度信号，不构成完整估值结论）",
-      "valuation_note": "真实跟踪标的为『恒生A股电网设备指数 HSCAUPG』，未找到可稳定取值的公开估值源；以中证同主题指数 931994 作近似参考；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261203，PE=25.4500）；分位按该指数近 10 年 PE 历史自算（窗口样本 1098 个交易日，全历史 1098 个，起 20220919）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
+      "reason": "估值数据不完整（缺 PB 维度），执行口径评分缺失 ⇒ 第三关不通过；研究口径降级评分 2.9 亦 < 7 分（单维度信号，不构成完整估值结论）",
+      "valuation_note": "真实跟踪标的为『恒生A股电网设备指数 HSCAUPG』，未找到可稳定取值的公开估值源；以中证同主题指数 931994 作近似参考；中证指数官网(csindex)｜PE历史自算分位(近10年)；PE 取中证官方最新（20261204，PE=24.8200）；分位按该指数近 10 年 PE 历史自算（窗口样本 1099 个交易日，全历史 1099 个，起 20220919）；该源不提供 PB 与股息率 ⇒ 留空待登记；按安全原则不写 valuation_score（A3 公式 / A5 阈值待用户确认，且缺 PB 维度、分位口径与蛋卷不可比）"
     },
     {
       "fund_code": "024412",
@@ -1710,24 +1710,24 @@
       "fund_type": "指数",
       "industry": "科创板人工智能",
       "rating": "C",
-      "historical_position_pct": 23.25,
-      "historical_zone": "偏低区域",
-      "historical_score": 7.0,
-      "six_month_position_pct": 23.25,
+      "historical_position_pct": 18.95,
+      "historical_zone": "极低区域",
+      "historical_score": 9.0,
+      "six_month_position_pct": 18.95,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "偏高",
-      "valuation_score": 2.2,
+      "valuation_score": 2.6,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SH000688",
       "benchmark_index_name": "科创50",
       "match_level": "proxy",
-      "pe": 102.1048,
-      "pb": 6.8757,
-      "dividend_yield": 0.0027,
-      "pe_percentile": 0.7731,
-      "pb_percentile": 0.7832,
+      "pe": 100.4791,
+      "pb": 6.5153,
+      "dividend_yield": 0.0029,
+      "pe_percentile": 0.7679,
+      "pb_percentile": 0.6893,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1735,7 +1735,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1744,9 +1744,9 @@
       "selection_reason": "单一来源，无第二可比来源；按 tier_2 采信",
       "valuation_proxy_basis": "科创板人工智能属科创板，用科创50(SH000688)近似",
       "proxy_confidence": "Medium",
-      "data_refresh_changed_result": "",
+      "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 2.2,
+        "research_score": 2.6,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -1777,19 +1777,19 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 23.25,
+          "actual_pct": 18.95,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 23.25,
+          "actual_pct": 18.95,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": false,
           "threshold_score": 7.0,
-          "actual_score": 2.2,
+          "actual_score": 2.6,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
@@ -1797,10 +1797,10 @@
       "cases": [
         "C"
       ],
-      "composite_score": 5.86,
+      "composite_score": 6.78,
       "status": "观察",
-      "reason": "长期低位但估值评分 2.2 < 7：估值偏贵或基本面变化，不补仓",
-      "valuation_note": "科创板人工智能属科创板，用科创50 近似；基础分 2.2 = 10 − (0.6×PE分位77.3% + 0.4×PB分位78.3%)×10（按已有维度归一化）"
+      "reason": "长期低位但估值评分 2.6 < 7：估值偏贵或基本面变化，不补仓",
+      "valuation_note": "科创板人工智能属科创板，用科创50 近似；基础分 2.6 = 10 − (0.6×PE分位76.8% + 0.4×PB分位68.9%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "025491",
@@ -1808,24 +1808,24 @@
       "fund_type": "指数",
       "industry": "卫星产业",
       "rating": "C",
-      "historical_position_pct": 10.9,
+      "historical_position_pct": 8.08,
       "historical_zone": "极低区域",
       "historical_score": 9.0,
-      "six_month_position_pct": 20.63,
+      "six_month_position_pct": 15.28,
       "six_month_zone": "近期低位",
       "six_month_score": 8.0,
       "valuation_status": "合理",
-      "valuation_score": 7.5,
+      "valuation_score": 7.8,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SZ399967",
       "benchmark_index_name": "中证军工",
       "match_level": "proxy",
-      "pe": 53.8647,
-      "pb": 2.892,
-      "dividend_yield": 0.0079,
-      "pe_percentile": 0.1748,
-      "pb_percentile": 0.352,
+      "pe": 52.9429,
+      "pb": 2.8425,
+      "dividend_yield": 0.008,
+      "pe_percentile": 0.1456,
+      "pb_percentile": 0.3292,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1833,7 +1833,7 @@
       "valuation_data_status": "proxy",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "Medium",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "limited",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1844,7 +1844,7 @@
       "proxy_confidence": "Medium",
       "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 7.5,
+        "research_score": 7.8,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -1875,19 +1875,19 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 10.9,
+          "actual_pct": 8.08,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 20.63,
+          "actual_pct": 15.28,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
           "pass": true,
           "threshold_score": 7.0,
-          "actual_score": 7.5,
+          "actual_score": 7.8,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
@@ -1895,10 +1895,10 @@
       "cases": [
         "A"
       ],
-      "composite_score": 8.25,
+      "composite_score": 8.34,
       "status": "重点补仓",
-      "reason": "三关全过（历史 10.90% < 50%、近 6 月 20.63% < 50%、估值 7.5 ≥ 7），综合评分 8.25",
-      "valuation_note": "卫星产业与军工交叉，主题近似；基础分 7.5 = 10 − (0.6×PE分位17.5% + 0.4×PB分位35.2%)×10（按已有维度归一化）"
+      "reason": "三关全过（历史 8.08% < 50%、近 6 月 15.28% < 50%、估值 7.8 ≥ 7），综合评分 8.34",
+      "valuation_note": "卫星产业与军工交叉，主题近似；基础分 7.8 = 10 − (0.6×PE分位14.6% + 0.4×PB分位32.9%)×10（按已有维度归一化）"
     },
     {
       "fund_code": "100032",
@@ -1906,24 +1906,24 @@
       "fund_type": "指数增强",
       "industry": "中证红利",
       "rating": "B",
-      "historical_position_pct": 4.42,
+      "historical_position_pct": 4.22,
       "historical_zone": "极低区域",
       "historical_score": 9.0,
-      "six_month_position_pct": 57.43,
+      "six_month_position_pct": 54.46,
       "six_month_zone": "近期偏高",
       "six_month_score": 4.0,
       "valuation_status": "偏高",
       "valuation_score": 2.8,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "SH000922",
       "benchmark_index_name": "中证红利",
       "match_level": "exact",
-      "pe": 9.2093,
-      "pb": 0.8954,
-      "dividend_yield": 0.0445,
-      "pe_percentile": 0.876,
-      "pb_percentile": 0.6004,
+      "pe": 9.2729,
+      "pb": 0.9016,
+      "dividend_yield": 0.0442,
+      "pe_percentile": 0.8812,
+      "pb_percentile": 0.6144,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -1931,7 +1931,7 @@
       "valuation_data_status": "available",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "High",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "yes",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -1967,13 +1967,13 @@
         "gate1_historical_low": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 4.42,
+          "actual_pct": 4.22,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 57.43,
+          "actual_pct": 54.46,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
@@ -1990,8 +1990,8 @@
       ],
       "composite_score": 5.64,
       "status": "观察",
-      "reason": "长期低位但近 6 个月位置 57.43% ≥ 50%：近期已反弹，禁止直接大额补仓，转价值观察仓；长期低位但估值评分 2.8 < 7：估值偏贵或基本面变化，不补仓",
-      "valuation_note": "基金明确跟踪中证红利指数；基础分 2.3 = 10 − (0.6×PE分位87.6% + 0.4×PB分位60.0%)×10（按已有维度归一化）；红利类股息率 4.45% 修正 +0.5"
+      "reason": "长期低位但近 6 个月位置 54.46% ≥ 50%：近期已反弹，禁止直接大额补仓，转价值观察仓；长期低位但估值评分 2.8 < 7：估值偏贵或基本面变化，不补仓",
+      "valuation_note": "基金明确跟踪中证红利指数；基础分 2.3 = 10 − (0.6×PE分位88.1% + 0.4×PB分位61.4%)×10（按已有维度归一化）；红利类股息率 4.42% 修正 +0.5"
     },
     {
       "fund_code": "270042",
@@ -1999,24 +1999,24 @@
       "fund_type": "QDII指数",
       "industry": "美股科技(纳指100)",
       "rating": "A",
-      "historical_position_pct": 85.36,
+      "historical_position_pct": 86.2,
       "historical_zone": "高位区域",
       "historical_score": 1.0,
-      "six_month_position_pct": 35.95,
+      "six_month_position_pct": 40.21,
       "six_month_zone": "正常",
       "six_month_score": 6.0,
       "valuation_status": "合理",
-      "valuation_score": 6.7,
+      "valuation_score": 7.2,
       "valuation_source": "蛋卷指数估值(danjuanfunds)",
-      "valuation_date": "12-03",
+      "valuation_date": "12-04",
       "benchmark_index_code": "NDX",
       "benchmark_index_name": "纳指100",
       "match_level": "exact",
-      "pe": 25.7836,
-      "pb": 7.9827,
-      "dividend_yield": 0.0053,
-      "pe_percentile": 0.184,
-      "pb_percentile": 0.5608,
+      "pe": 25.058,
+      "pb": 7.7581,
+      "dividend_yield": 0.0055,
+      "pe_percentile": 0.1248,
+      "pb_percentile": 0.5196,
       "dividend_yield_percentile": null,
       "valuation_missing": false,
       "valuation_missing_reason": "",
@@ -2024,7 +2024,7 @@
       "valuation_data_status": "available",
       "valuation_dimensions_available": "pe,pb,dividend_yield",
       "valuation_data_quality": "High",
-      "valuation_data_time": "2026-12-03 15:00",
+      "valuation_data_time": "2026-12-04 15:00",
       "valuation_execution_usable": "yes",
       "source_1": "蛋卷指数估值(danjuanfunds)",
       "source_2": "",
@@ -2033,9 +2033,9 @@
       "selection_reason": "单一来源，无第二可比来源；按 tier_2 采信",
       "valuation_proxy_basis": "",
       "proxy_confidence": "",
-      "data_refresh_changed_result": "",
+      "data_refresh_changed_result": "true",
       "research_layer": {
-        "research_score": 6.7,
+        "research_score": 7.2,
         "basis": "full",
         "dimensions_used": [
           "pe",
@@ -2060,19 +2060,19 @@
         "gate1_historical_low": {
           "pass": false,
           "threshold_pct": 50.0,
-          "actual_pct": 85.36,
+          "actual_pct": 86.2,
           "label": "第一关：历史位置 < 50%"
         },
         "gate2_six_month_not_high": {
           "pass": true,
           "threshold_pct": 50.0,
-          "actual_pct": 35.95,
+          "actual_pct": 40.21,
           "label": "第二关：近 6 个月位置 < 50%"
         },
         "gate3_valuation_ok": {
-          "pass": false,
+          "pass": true,
           "threshold_score": 7.0,
-          "actual_score": 6.7,
+          "actual_score": 7.2,
           "label": "第三关：估值评分 ≥ 7 分"
         }
       },
@@ -2080,10 +2080,10 @@
       "cases": [
         "D"
       ],
-      "composite_score": 4.21,
+      "composite_score": 4.36,
       "status": "正常持有",
-      "reason": "历史位置 85.36% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
-      "valuation_note": "基金明确跟踪纳斯达克100；基础分 6.7 = 10 − (0.6×PE分位18.4% + 0.4×PB分位56.1%)×10（按已有维度归一化）"
+      "reason": "历史位置 86.20% 属长期高位：即使近期下跌也不简单补仓，防价值陷阱",
+      "valuation_note": "基金明确跟踪纳斯达克100；基础分 7.2 = 10 − (0.6×PE分位12.5% + 0.4×PB分位52.0%)×10（按已有维度归一化）"
     }
   ]
 }
