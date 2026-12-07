@@ -1,22 +1,16 @@
 {
   "schema": "fund-readonly-nav-series/v1",
   "readonly": true,
-  "generated_at": "2026-12-04 11:03:14",
-  "as_of_nav_date": "2026-12-03",
+  "generated_at": "2026-12-07 15:11:40",
+  "as_of_nav_date": "2026-12-04",
   "fund_code": "017999",
   "fund_name": "中欧融恒平衡混合C",
   "nav_type": "official",
   "nav_scope": "near_1y",
-  "window_start": "2025-12-03",
-  "window_end": "2026-12-03",
+  "window_start": "2025-12-04",
+  "window_end": "2026-12-04",
   "count": 243,
   "nav_series": [
-    {
-      "fund_code": "017999",
-      "fund_name": "中欧融恒平衡混合C",
-      "nav_date": "2025-12-03",
-      "unit_nav": "1.5279"
-    },
     {
       "fund_code": "017999",
       "fund_name": "中欧融恒平衡混合C",
@@ -1468,6 +1462,12 @@
       "fund_name": "中欧融恒平衡混合C",
       "nav_date": "2026-12-03",
       "unit_nav": "1.2961"
+    },
+    {
+      "fund_code": "017999",
+      "fund_name": "中欧融恒平衡混合C",
+      "nav_date": "2026-12-04",
+      "unit_nav": "1.2839"
     }
   ]
 }
