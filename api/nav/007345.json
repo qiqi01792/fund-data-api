@@ -1,28 +1,16 @@
 {
   "schema": "fund-readonly-nav-series/v1",
   "readonly": true,
-  "generated_at": "2026-12-07 15:11:40",
-  "as_of_nav_date": "2026-12-04",
+  "generated_at": "2026-12-08 10:34:52",
+  "as_of_nav_date": "2026-12-07",
   "fund_code": "007345",
   "fund_name": "富国科技创新灵活配置混合",
   "nav_type": "official",
   "nav_scope": "near_1y",
-  "window_start": "2025-12-04",
-  "window_end": "2026-12-04",
-  "count": 243,
+  "window_start": "2025-12-07",
+  "window_end": "2026-12-07",
+  "count": 242,
   "nav_series": [
-    {
-      "fund_code": "007345",
-      "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2025-12-04",
-      "unit_nav": "1.8225"
-    },
-    {
-      "fund_code": "007345",
-      "fund_name": "富国科技创新灵活配置混合",
-      "nav_date": "2025-12-05",
-      "unit_nav": "1.8301"
-    },
     {
       "fund_code": "007345",
       "fund_name": "富国科技创新灵活配置混合",
@@ -1468,6 +1456,12 @@
       "fund_name": "富国科技创新灵活配置混合",
       "nav_date": "2026-12-04",
       "unit_nav": "2.0393"
+    },
+    {
+      "fund_code": "007345",
+      "fund_name": "富国科技创新灵活配置混合",
+      "nav_date": "2026-12-07",
+      "unit_nav": "2.0023"
     }
   ]
 }
