@@ -1,28 +1,16 @@
 {
   "schema": "fund-readonly-nav-series/v1",
   "readonly": true,
-  "generated_at": "2026-12-07 15:11:40",
-  "as_of_nav_date": "2026-12-04",
+  "generated_at": "2026-12-08 10:34:52",
+  "as_of_nav_date": "2026-12-07",
   "fund_code": "270042",
   "fund_name": "广发纳斯达克100ETF联接(QDII)A",
   "nav_type": "official",
   "nav_scope": "near_1y",
-  "window_start": "2025-12-04",
-  "window_end": "2026-12-04",
-  "count": 242,
+  "window_start": "2025-12-07",
+  "window_end": "2026-12-07",
+  "count": 241,
   "nav_series": [
-    {
-      "fund_code": "270042",
-      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2025-12-04",
-      "unit_nav": "7.4570"
-    },
-    {
-      "fund_code": "270042",
-      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
-      "nav_date": "2025-12-05",
-      "unit_nav": "7.4912"
-    },
     {
       "fund_code": "270042",
       "fund_name": "广发纳斯达克100ETF联接(QDII)A",
@@ -1462,6 +1450,12 @@
       "fund_name": "广发纳斯达克100ETF联接(QDII)A",
       "nav_date": "2026-12-03",
       "unit_nav": "7.5330"
+    },
+    {
+      "fund_code": "270042",
+      "fund_name": "广发纳斯达克100ETF联接(QDII)A",
+      "nav_date": "2026-12-04",
+      "unit_nav": "7.3379"
     }
   ]
 }
