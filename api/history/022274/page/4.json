@@ -1,7 +1,7 @@
 {
   "schema": "fund-readonly-history-page/v1",
   "readonly": true,
-  "generated_at": "2026-12-09 11:22:01",
+  "generated_at": "2026-12-10 10:21:32",
   "fund_code": "022274",
   "fund_name": "国泰港股红利ETF联接A",
   "nav_type": "official",
@@ -9,15 +9,15 @@
   "page": 4,
   "page_size": 150,
   "page_count": 4,
-  "total_records": 525,
-  "record_count": 75,
+  "total_records": 526,
+  "record_count": 76,
   "has_next": false,
   "next_page_url": "",
   "prev_page_url": "/api/history/022274/page/3.json",
   "query_start_date": "2024-10-09",
-  "query_end_date": "2026-12-08",
+  "query_end_date": "2026-12-09",
   "page_start_date": "2026-08-18",
-  "page_end_date": "2026-12-08",
+  "page_end_date": "2026-12-09",
   "records_order": "ascending_by_nav_date",
   "date_filter_note": "静态托管不支持服务端日期过滤；start_date/end_date 请由调用方在客户端按 nav_date 过滤",
   "records": [
@@ -395,6 +395,11 @@
       "nav_date": "2026-12-08",
       "unit_nav": "1.1025",
       "accumulated_nav": "1.1445"
+    },
+    {
+      "nav_date": "2026-12-09",
+      "unit_nav": "1.1003",
+      "accumulated_nav": "1.1423"
     }
   ]
 }
